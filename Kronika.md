@@ -186,7 +186,7 @@ Jesienią 2000 roku złodzieje pobili stróża stawów w Przyrzeczu i ukradli
 
 ### Mistrzowie
 
-We wrześniu 2007 roku Breńsk miał najładniejszy wieniec na gminnych dożynkach. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262) Rok później wygrał Turniej Sołectw. Trzeba było trafić ziemniakiem do celu i szybko biec z lektyką. Rzeczenica i Pieniężnica zostały z tyłu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577)
+We wrześniu 2007 roku Breńsk miał najładniejszy wieniec na gminnych dożynkach. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262) Rok później wygrał Turniej Sołectw. Trzeba było trafić ziemniakiem do celu i szybko biec z lektyką. Rzeczenica i [Pieniężnica](https://adamzorib.github.io/pienieznica/) zostały z tyłu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577)
 
 ### Stare cmentarze
 
