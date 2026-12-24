@@ -114,7 +114,7 @@ Po kilku dniach gazeta wydrukowała sprostowanie. Przysłał je sam Matz. Jeleni
 
 ### Ogień w młynie
 
-Rok później, w sierpniu, w Przyrzeczu wybuchł nocny pożar. Matz stracił dom z tartakiem, dom robotników, stajnię i duży zapas drewna. Drewno nie było ubezpieczone. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756) Tartak odbudowano, bo jest na mapie z 1935 roku. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) Jeszcze w 1915 roku młynarz dawał ogłoszenia do gazety. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.286.21070511)
+W sierpniu 1896 roku w Przyrzeczu wybuchł nocny pożar. Matz stracił dom z tartakiem, dom robotników, stajnię i duży zapas drewna. Drewno nie było ubezpieczone. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756) Tartak odbudowano, bo jest na mapie z 1935 roku. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) Jeszcze w 1915 roku młynarz dawał ogłoszenia do gazety. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.286.21070511)
 
 Z ogłoszeń widać, że żył zamożnie. Szukał czeladnika, [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_176_257458) a w 1896 roku trzymał w domu nauczycielkę, pannę Annę Grumm. [33](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=532) W 1914 roku miał telefon. W samym Breńsku nie znaleźliśmy wtedy żadnego. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
@@ -210,7 +210,7 @@ Po dawnych mieszkańcach zostały dwa cmentarze. W Breńsku w 1992 roku wida�
 
 ### Dziś
 
-Na koniec 2025 roku Breńsk miał 72 mieszkańców, a Dzików 15. [64](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) To kilkanaście osób więcej niż Breńsk w 1821 roku. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) Las dalej stoi dookoła.
+Na koniec 2025 roku Breńsk miał 72 mieszkańców, a Dzików 15. [64](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) Sam Breńsk ma więc kilkanaście osób więcej niż w 1821 roku. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) Las dalej stoi dookoła.
 
 ## Kalendarium
 
@@ -298,7 +298,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 180 | 22 domy. Cała gmina 434. [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 157 | 23 domy. Cała gmina 406. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 151 | Cała gmina 406. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 1925 | 357 | Spis powszechny. Cała gmina Dickhof, czyli Breńsk, Dzików i Przyrzecze. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 357 | Spis powszechny. Cała gmina Dickhof, czyli Breńsk, Dzików i Przyrzecze. Inne opracowanie podaje 359. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html) |
 | 1933 | 316 | Spis powszechny. Cała gmina Dickhof, czyli Breńsk, Dzików i Przyrzecze. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 303 | Spis powszechny. Cała gmina Dickhof, czyli Breńsk, Dzików i Przyrzecze. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2001 | około 100 | Policzyła rodzina sołtysa. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) |
