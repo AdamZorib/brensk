@@ -74,7 +74,7 @@ Gdańska gazeta opisuje sprawę Albrechtów z Breńska. [15](https://archive.or
 
 ### Dwustu jedenastu
 
-W 1821 roku w Breńsku mieszkały 54 osoby. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) W 1868 już 211, w dziewiętnastu domach. Więcej nie zapisano ani przedtem, ani potem. Szkoła była w Dzikowie. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+W 1821 roku w Breńsku mieszkały 54 osoby. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) W latach sześćdziesiątych XIX wieku naliczono ich już 211, w dziewiętnastu domach. Więcej nie zapisano ani przedtem, ani potem. Szkoła była w Dzikowie. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W grudniu 1867 roku było tu 188 osób, a w 1871 roku 179. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
 ## 1871–1918 · Kłopoty pana Matza
 
@@ -238,7 +238,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **31 VIII 1864** — Gazeta opisuje znachora z Czarnego. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
 
-**1868** — 211 mieszkańców, najwięcej w spisach. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+**1867** — 188 mieszkańców. Kilka lat wcześniej było ich 211, najwięcej w spisach. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
 
 **9 IX 1874** — Breńsk w gminie Dzików. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413)
 
@@ -291,7 +291,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1789 | 6 dymów | Dzików 8, młyn 2. [8](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165) |
 | 1821 | 54 | Dzików 27, młyn 22. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) [11](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=237) |
 | 1845 | 100 | 12 domów. [14](https://www.digitale-sammlungen.de/de/view/bsb11121972?page=769) |
-| 1868 | 211 | 19 domów. 200 ewangelików, 11 katolików. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
+| przed 1867 | 211 | 19 domów. 200 ewangelików, 11 katolików. Druk z 1868 roku. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
+| 1867 | 188 | Spis powszechny. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1871 | 179 | 19 domów. 161 ewangelików, 15 katolików. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1885 | 197 | 22 domy. Cała gmina 462 osoby. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 180 | 22 domy. Cała gmina 434. [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 157 | 23 domy. Cała gmina 406. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
@@ -332,7 +334,7 @@ W niemieckich wykazach szukaj *Brenzig* i *Dickhof, Kreis Schlochau*. Od 1874 
 
 Urząd stanu cywilnego był w Czarnem, po niemiecku Hammerstein. Katolicy z Breńska należeli w 1910 roku do parafii w Nadziejewie, po niemiecku Hansfelde, a ewangelicy do Gockowa, po niemiecku Gotzkau. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Parafia ewangelicka zmieniała się. W 1885 roku było to Olszanowo, po niemiecku Elsenau, a w latach 1895–1905 Rzeczenica, po niemiecku Stegers. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -426,7 +428,7 @@ Breńsk, bis 1945 Brenzig, liegt an der Straße von Hammerstein nach Stegers. De
 
 1874 kamen Brenzig, Ziemermühle, Lustingshof und Faulwiese zur Gemeinde Dickhof. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413) 1893 bekam Brenzig eine eigene Lehrerstelle. [24](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=229) Am 26. Februar 1945 wurde das Dorf besetzt. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-Einwohner: 54 im Jahr 1821, 211 im Jahr 1868, 180 im Jahr 1895, 151 im Jahr 1910. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Einwohner: 54 im Jahr 1821, 179 im Jahr 1871, 180 im Jahr 1895, 151 im Jahr 1910. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 Zur Familienforschung: Standesamt Hammerstein, 1910 katholisches Kirchspiel Hansfelde, evangelisches Kirchspiel Gotzkau. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -626,7 +628,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [Majonez truskawkowy, zdjęcia wsi Breńsk, Wikimedia Commons, 5 VIII 2022](https://commons.wikimedia.org/wiki/Category:Bre%C5%84sk) · PL  
    Cztery zdjęcia, licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+65. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+   S. 482–483, nr 12 „Brenzig”: 179 osób, 19 domów, 103 urodzone na miejscu; w 1867 roku 188 osób. — Odczyt ze skanu · XII 2026
+
+66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
