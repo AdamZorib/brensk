@@ -1,0 +1,587 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1772 · Najpierw był młyn
+
+Breńsk leży przy szosie z Czarnego do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Do 1945 roku nazywał się Brenzig. Dookoła jest las. Badacz dawnych osad nazwał tutejsze pola wyspą wyrąbaną wśród drzew. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) W tej kronice są też dwaj sąsiedzi z lasu: Dzików i Przyrzecze.
+
+### Borowy Młyn
+
+Najstarszy ślad ludzi w tym miejscu to młyn. W 1570 roku nazywał się Borowy, czyli leśny. Stał nad Czernicą, w dzisiejszym Przyrzeczu. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) O samej wsi Breńsk nikt wtedy jeszcze nie pisał.
+
+### Młynarz z papierami
+
+W 1615 roku młyn dostał ojciec Szymona Grzanki. Nadała go Dorota Konarska, żona wojewody pomorskiego, która trzymała wtedy [starostwo](https://adamzorib.github.io/czarne/slownik.html#starosta) w Czarnem. Nadała „wiecznemi czasy”. Potwierdzili to dwaj królowie: Zygmunt III i Władysław IV. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Według tych papierów młynarz miał płacić od młyna, 36 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga) roli i pięciu morgów łąk „po fl. 8”. W 1664 roku przyjechali królewscy urzędnicy. Zapisali, co papiery mówią. A potem dopisali, co jest naprawdę: „Teraz jednak płaci co rok” trzydzieści [florenów](https://adamzorib.github.io/czarne/slownik.html#floren). [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Dwa miesiące później król jeszcze raz potwierdził prawa Szymona. [4](http://agadd.home.net.pl/metrykalia/4/3/sygn.%209/pages/PL_1_4_3-9_0009v.htm)
+
+![„Trzeci młyn, Borowy nazwany”](assets/mlyn1664.webp)
+
+Zapis królewskich urzędników o młynie Szymona Grzanki. Druk z 1938 roku. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Kiedy powstał Breńsk?
+
+W książkach stoi rok 1615. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Ale zapis z tego roku mówi o młynie, a młyn był w Przyrzeczu. Kiedy ktoś pierwszy zamieszkał w samym Breńsku, nie wiemy. Nazwa wsi pojawia się w znanych nam źródłach dopiero w 1775 roku, jako „Prenske”. [7](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519)
+
+### Smoła i dym
+
+Dzików zaczął się od smolarni. Od 1715 roku uprawiano tam także ziemię. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) Smołę wytapiano w piecach z sosnowego drewna. W 1664 roku smolarzom w całym starostwie nie wolno było ścinać drzew. Brali wykopane pnie i sosny, które już leżały. Każdy oddawał co roku beczkę smoły. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Miejsce po wsi
+
+Na mapie z 1935 roku, na zachód od młyna, jest w lesie napis „Die Dorfstelle”. Znaczy: miejsce po wsi. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) Po jakiej wsi, nie udało się ustalić.
+
+## 1772–1871 · Wieś rośnie czterokrotnie
+
+### Dwaj katolicy
+
+W 1773 roku pruscy urzędnicy opisali Dzików: nowa osada w królewskim lesie, sześciu gospodarzy, żyją głównie ze smoły. Wszyscy są luteranami „oprócz dwóch gospodarzy”. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html)
+
+### Sześć dymów
+
+W spisie z 1789 roku Breńsk ma sześć [dymów](https://adamzorib.github.io/czarne/slownik.html#dym) i dwie nazwy: Brensk albo Schüttkathen. [8](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165) Ta druga znaczyła podobno chaty na mule, który naniosła woda. Nazwę Breńsk też wywodzi się od błota. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
+
+![Sześć dymów](assets/spis1789.webp)
+
+Breńsk, Dzików i młyn w pruskim spisie miejscowości. Wiersze złożono z trzech stron. [8](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165)
+
+![Osady w lesie](assets/mapa1800.webp)
+
+Litery „M. u. S. M.” znaczą młyn i tartak, a „T. O.” to piec do wypalania smoły. [9](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Kalendarz lasu
+
+Las żywił wszystkich. W lutym 1828 roku w leśniczówce w Dzikowie licytowano 1080 sążni dębiny na opał i około 1400 sosen, które powalił wiatr. Obok płynęła rzeka, którą można było drewno spławić. [12](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
+
+Właściciel dóbr ogłaszał terminy z góry. Na 1834 rok kupcy mieli przyjść do Breńska 20 stycznia, 24 lutego, 17 marca i 24 kwietnia. Zawsze o dziewiątej rano i zawsze z gotówką. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=666)
+
+![Kalendarz sprzedaży drewna](assets/drewno1833.webp)
+
+W ostatniej kolumnie są miejsca zbiórek, wśród nich Zimmermühle i Brenzig. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=666)
+
+### Wielki ogień
+
+W 1864 roku gdańska gazeta opisała sprawę z sądu. Żona zagrodnika Albrechta z Breńska miała wysypkę. Zapytała o radę Laasera Lazarusa, handlarza z Czarnego. Usłyszała, że chorobę zadali jej źli ludzie. Ciało odpadnie jej od kości, a potem zachoruje mąż i bydło. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
+
+Lazarus poprosił o pieniądze, o których mąż nie wie. Takich nie miała. Mąż dał więc [talara](https://adamzorib.github.io/czarne/slownik.html#talar), a znachor poszedł za stajnię i podrapał ziemię, jakby go zakopywał. Potem kazał rozpalić w kominku wielki ogień. Machał drzwiami izby i wołał: „przez zawias i przez ciebie”. Wreszcie ogłosił, że resztę pieniędzy trzeba spalić. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
+
+Albrecht miał wątpliwości. Lazarus uspokoił go wersem ze śpiewnika kościelnego. Na koniec sprzedał mu za talara pudełeczko białej, tłustej masy. Małżonkowie stracili około siedmiu talarów. Sąd dał oszustowi trzy miesiące więzienia i sto talarów grzywny. Podobnie oszukał kobietę w [Sierpowie](https://adamzorib.github.io/sierpowo/). [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
+
+![„Kuglarz i oszust”](assets/znachor1864.webp)
+
+Gdańska gazeta opisuje sprawę Albrechtów z Breńska. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
+
+### Dwustu jedenastu
+
+W 1821 roku w Breńsku mieszkały 54 osoby. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) W 1868 już 211, w dziewiętnastu domach. Więcej nie zapisano ani przedtem, ani potem. Szkoła była w Dzikowie. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+
+## 1871–1918 · Kłopoty pana Matza
+
+### Duży pod małym
+
+9 września 1874 roku Breńsk, młyn i dwie małe osady połączono z Dzikowem w jedną gminę. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413) Breńsk był z nich największy, ale gmina dostała nazwę Dickhof, po Dzikowie. Dlatego w niemieckich spisach do 1945 roku trzeba szukać Breńska pod Dzikowem.
+
+![Cztery osady dołączone do Dzikowa](assets/gmina1874.webp)
+
+Zawiadomienie w dzienniku urzędowym. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413)
+
+### Pięćdziesiąt lat z dziećmi
+
+W lutym 1886 roku nauczyciel Haß z Dzikowa obchodził pięćdziesięciolecie pracy. Dostał za to order. [20](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_054_138995) [21](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_053_138994) Jego następca miał w jednej klasie 99 dzieci. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html)
+
+### Własna szkoła
+
+W 1893 roku Breńsk dostał wreszcie własną posadę nauczyciela. [24](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=229) Dzieci nie musiały już chodzić przez las do Dzikowa.
+
+![Szukają nauczyciela](assets/szkola1893.webp)
+
+Posada w Breńsku była całkiem nowa. [24](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=229)
+
+### Posag córki
+
+18 czerwca 1894 roku był w Czarnem targ bydła. Kręcili się na nim kieszonkowcy. „Człowiekowi z Breńska ukradziono w lokalu około 500 marek. Był to posag jego córki”, napisała gazeta. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_142_246915) Nazwiska nie podała. Co było ze ślubem, nie wiemy.
+
+![„Był to posag jego córki”](assets/posag1894.webp)
+
+Wiadomość z targu bydła w Czarnem. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_142_246915)
+
+### Kto zastrzelił jelenia
+
+W lipcu 1895 roku ta sama gazeta doniosła, że młynarz August Matz z Przyrzecza zastrzelił wielkiego jelenia. Zwierzę ważyło cztery i pół [cetnara](https://adamzorib.github.io/czarne/slownik.html#cetnar). Leśnicy mówili, że większego w tych lasach nie widzieli. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443)
+
+Po kilku dniach gazeta wydrukowała sprostowanie. Przysłał je sam Matz. Jelenia zastrzelił nie on, tylko jego księgowy, pan Wolter. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_170_257451)
+
+### Ogień w młynie
+
+Rok później, w sierpniu, w Przyrzeczu wybuchł nocny pożar. Matz stracił dom z tartakiem, dom robotników, stajnię i duży zapas drewna. Drewno nie było ubezpieczone. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756) Tartak odbudowano, bo jest na mapie z 1935 roku. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) Jeszcze w 1915 roku młynarz dawał ogłoszenia do gazety. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.286.21070511)
+
+![Nocny pożar](assets/pozar1896.webp)
+
+Spłonęły dom z tartakiem, dom robotników i stajnia. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756)
+
+### Mały Erich
+
+6 października 1897 roku nauczyciel Reschke i jego żona ogłosili w gazecie: „Dzisiaj nasz mały Erich dostał, z Bożą pomocą, zdrową i silną siostrzyczkę”. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762) Pół roku później posada w Breńsku znów była wolna. [33](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=212)
+
+### Poczta i następca tronu
+
+W marcu 1898 roku wieś dostała małą placówkę pocztową. [32](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141) We wrześniu 1912 roku przeszły tędy manewry. Niemiecki następca tronu utknął samochodem za artylerią w wąskiej ulicy Czarnego. Część z pięciu tysięcy żołnierzy nocowała potem w Breńsku. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714) Czy książę też tędy przejechał, gazeta nie pisze.
+
+## 1918–1945 · Dziewiętnaścioro uczniów
+
+### Szkoła tu i szkoła tam
+
+W 1927 roku szkoła w Breńsku miała dziewiętnaścioro dzieci, a w Dzikowie dwadzieścioro. W każdej uczył jeden nauczyciel. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) Dwa lata wcześniej cała gmina liczyła 359 osób. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html)
+
+### Do kościoła daleko
+
+Kościoła w Breńsku nie było. Katolicy chodzili do [Nadziejewa](https://adamzorib.github.io/nadziejewo/). [41](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) Ewangelicy należeli w 1910 roku do parafii w [Gockowie](https://adamzorib.github.io/gockowo/). [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+### Luty 1945
+
+Breńsk i Dzików zajęto 26 lutego 1945 roku. Taką datę podało kalendarium walk w gazecie z 1970 roku. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji o ucieczce mieszkańców i o walkach nie znaleźliśmy. To największa luka w tej kronice.
+
+## 1945–1989 · Wieś zmienia nazwę
+
+### Napad w lesie
+
+Jan Grugiel z Rzeczenicy zapamiętał napad z pierwszych lat po wojnie. Furmanka wiozła Niemców na stację w Czarnem. W lesie koło Breńska napadła ich banda i zastrzeliła konia. Sprawców złapano. [43](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=142)
+
+### Nowi sąsiedzi
+
+We wrześniu 1947 roku w Dzikowie mieszkało czterdzieści rodzin polskich i dwadzieścia jeden ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [45](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Breńska w tym spisie osobno nie ma.
+
+### Brzęczek
+
+Po wojnie wieś nazywała się Brzęczek. [44](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [46](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) Tak samo pisał o niej słownik już w 1880 roku. [2](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_I/420) W czerwcu 1950 roku ogłoszono nowe nazwy. Brzęczek stał się Breńskiem. Wesoła zmieniła się w Łuszczyn, Leśny Młyn w Przyrzecze, a Zgniłe Łąki w Sapy. [47](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Do wsi wróciła w ten sposób nazwa ze spisu z 1789 roku. [8](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165)
+
+![Stara i nowa nazwa](assets/nazwy1950.webp)
+
+W kolumnach są kolejno: gmina, dotychczasowa nazwa, nowa nazwa i nazwa niemiecka. [47](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
+
+### Książki w cudzym domu
+
+Kiedy zamknięto szkołę w Breńsku, nie wiemy. W 2001 roku mówiono, że minęło już kilkadziesiąt lat. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) Zostały książki. W 1989 roku jeden z mieszkańców prowadził we własnym domu punkt biblioteczny. Drugi taki dom był w Dzikowie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
+
+## Od 1989 · Blisko i daleko od szosy
+
+### Pusta ulica
+
+W marcu 2001 roku przyjechał tu reporter. Breńsk miał kiedyś najwięcej bydła w gminie. Potem przyszła choroba szalonych krów i kilogram wołowiny kosztował 1,40 złotego. We wsi nie było sklepu. „W soboty i niedziele na ulicy trudno zobaczyć kogokolwiek”, mówiła Józefa Osiurak, żona sołtysa. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579)
+
+Ilu ludzi tu mieszka? Policzyła to córka sołtysa, na zadanie do szkoły. Wyszło około stu. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) Jej ojciec, Roman Osiurak, był sołtysem od 1981 roku, z jedną czteroletnią przerwą. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551)
+
+![Ceglany dom przy szosie](assets/dom2022.webp)
+
+Fot. Majonez truskawkowy, Wikimedia Commons, CC BY-SA 4.0, kadr przycięty. [57](https://commons.wikimedia.org/wiki/Category:Bre%C5%84sk)
+
+### Koło na rzece
+
+W Przyrzeczu reporter zobaczył na rzece wielkie drewniane koło. Obok stał zniszczony budynek, „jakiś dworek”. Kupił go człowiek z Konina, który szukał ciszy i chciał hodować ryby. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) To najpewniej dawna posiadłość młynarza Matza. Dzisiejszego stanu nie sprawdzaliśmy.
+
+### Czterysta kilo pstrągów
+
+Jesienią 2000 roku złodzieje pobili stróża stawów w Przyrzeczu i ukradli 400 kilogramów pstrągów. Złapano ich już następnego dnia. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) W październiku 2002 roku w Breńsku spłonęła stodoła. Strażacy z sześciu miejscowości gasili ją sześć godzin. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
+
+### Mistrzowie
+
+We wrześniu 2007 roku Breńsk miał najładniejszy wieniec na gminnych dożynkach. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262) Rok później wygrał Turniej Sołectw. Trzeba było trafić ziemniakiem do celu i szybko biec z lektyką. Rzeczenica i Pieniężnica zostały z tyłu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577)
+
+### Stare cmentarze
+
+Po dawnych mieszkańcach zostały dwa cmentarze. W Breńsku w 1992 roku widać było dwie mogiły, resztki kamiennego muru i stare drzewa. [55](https://poewangelicku.pl/przewodnik/dziedzictwo/brensk-cmentarz.html) W lesie koło Przyrzecza stoją nagrobki z lat 1881, 1896 i 1898. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html)
+
+### Dziś
+
+Na koniec 2025 roku Breńsk miał 72 mieszkańców, a Dzików 15. [56](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) To kilkanaście osób więcej niż Breńsk w 1821 roku. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) Las dalej stoi dookoła.
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**1570** — Borowy Młyn, najstarszy ślad. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
+
+**1615** — Dorota Konarska nadaje młyn ojcu Szymona Grzanki. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**10 XI 1664** — Królewscy urzędnicy spisują młyn. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**20 I 1665** — Król potwierdza prawa młynarza. [4](http://agadd.home.net.pl/metrykalia/4/3/sygn.%209/pages/PL_1_4_3-9_0009v.htm)
+
+**1715** — W Dzikowie obok smolarni powstaje gospodarstwo. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81)
+
+**7 III 1773** — Pruski opis Dzikowa. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+
+**1775** — Pierwszy znany zapis nazwy wsi: Prenske. [7](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519)
+
+**1789** — Breńsk ma sześć dymów. [8](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165)
+
+**26 II 1828** — Licytacja drewna w Dzikowie. [12](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
+
+**11 XII 1833** — Kalendarz sprzedaży drewna. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=666)
+
+**31 VIII 1864** — Gazeta opisuje znachora z Czarnego. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
+
+**1868** — 211 mieszkańców, najwięcej w spisach. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+
+**9 IX 1874** — Breńsk w gminie Dzików. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413)
+
+**28 II 1886** — Nauczyciel Haß kończy pięćdziesiąt lat pracy. [20](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_054_138995)
+
+**1893** — Pierwsza posada nauczyciela w Breńsku. [24](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=229)
+
+**18 VI 1894** — Kradzież posagu na targu. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_142_246915)
+
+**2 VII 1895** — Księgowy Wolter strzela do jelenia. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_170_257451)
+
+**VIII 1896** — Pożar w Przyrzeczu. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756)
+
+**6 X 1897** — Mały Erich ma siostrę. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762)
+
+**23 III 1898** — We wsi działa placówka pocztowa. [32](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141)
+
+**IX 1912** — Żołnierze z manewrów nocują we wsi. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714)
+
+**1927** — Dziewiętnaścioro dzieci w szkole. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**26 II 1945** — Zajęcie Breńska i Dzikowa. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**14 IX 1947** — Dzików: 40 rodzin polskich i 21 ukraińskich. [45](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10)
+
+**5 VI 1950** — Brzęczek staje się Breńskiem. [47](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
+
+**1989** — Biblioteka w prywatnym domu. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
+
+**30 III 2001** — Reportaż „Blisko i daleko od szosy”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579)
+
+**X 2002** — Stodoła płonie sześć godzin. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
+
+**IX 2008** — Zwycięstwo w Turnieju Sołectw. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Breńsku?
+
+*Sam Breńsk, bez Dzikowa i Przyrzecza*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1789 | 6 dymów | Dzików 8, młyn 2. [8](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165) |
+| 1821 | 54 | Dzików 27, młyn 22. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) [11](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=237) |
+| 1845 | 100 | 12 domów. [14](https://www.digitale-sammlungen.de/de/view/bsb11121972?page=769) |
+| 1868 | 211 | 19 domów. 200 ewangelików, 11 katolików. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
+| 1885 | 197 | 22 domy. Cała gmina 462 osoby. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
+| 1895 | 180 | 22 domy. Cała gmina 434. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 157 | 23 domy. Cała gmina 406. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
+| 1910 | 151 | Cała gmina 406. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 2001 | około 100 | Policzyła córka sołtysa. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) |
+| 2010 | 79 | Dzików 21. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) |
+| 2025 | 72 | Dzików 15. [56](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
+
+### Imiona i nazwiska
+
+**Szymon Grzanka** — młynarz w Borowym Młynie w 1664 roku
+
+**Dorota Konarska** — nadała młyn w 1615 roku
+
+**Małżonkowie Albrecht** — zagrodnicy, uwierzyli znachorowi
+
+**Laaser Lazarus** — handlarz z Czarnego, skazany za oszustwo
+
+**Haß** — nauczyciel w Dzikowie przez pięćdziesiąt lat
+
+**August Matz** — młynarz w Przyrzeczu, właściciel tartaku
+
+**Wolter** — księgowy, który zastrzelił jelenia
+
+**Reschke** — nauczyciel w Breńsku, ojciec małego Ericha
+
+**Jan Grugiel** — mieszkaniec Rzeczenicy, spisał wspomnienia
+
+**Józefa i Roman Osiurakowie** — sołtys i jego żona
+
+### Gdzie szukać śladów rodziny?
+
+W niemieckich wykazach szukaj *Brenzig* i *Dickhof, Kreis Schlochau*. Od 1874 roku Breńsk należał do gminy Dickhof, więc w spisach często jest tylko ta nazwa. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413) Młyn w Przyrzeczu to Ziemermühle albo Zimmermühle. W powojennych papierach wieś nazywa się Brzęczek. [46](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+Urząd stanu cywilnego był w Czarnem, po niemiecku Hammerstein. Katolicy z Breńska należeli w 1910 roku do parafii w Nadziejewie, po niemiecku Hansfelde, a ewangelicy do Gockowa, po niemiecku Gotzkau. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Parafia ewangelicka zmieniała się. W 1885 roku było to Olszanowo, po niemiecku Elsenau, a w latach 1895–1905 Rzeczenica, po niemiecku Stegers. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [58](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia szkoły w Breńsku i datę jej zamknięcia. Fotografie młyna i koła w Przyrzeczu. Wspomnienia pierwszych powojennych mieszkańców. Dawnego zdjęcia wsi nie znaleźliśmy żadnego.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Breńskiem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Breńsk (Brenzig)
+
+Domy wzdłuż szosy, dookoła las. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Przyrzecze (Ziemermühle)
+
+Dawny Borowy Młyn. W 1935 roku był tu tartak. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Dzików (Dickhof)
+
+Najpierw smolarnia, potem wieś. Dała nazwę całej gminie. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413)
+
+### Łuszczyn (Lustingshof)
+
+Do 1950 roku nazywał się Wesoła. [47](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
+
+### Sapy (Faulwiese)
+
+Do 1950 roku Zgniłe Łąki. [47](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
+
+### Miejsce po wsi (Die Dorfstelle)
+
+Napis w środku lasu. Nie wiemy, jaka to była wieś. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Gockowo (Gotzkau)
+
+Parafia ewangelików z Breńska w 1910 roku. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ma [własną kronikę](https://adamzorib.github.io/gockowo/).
+
+### Rzeczenica (Stegers)
+
+Siedziba gminy, pięć kilometrów szosą. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) Ma [własną kronikę](https://adamzorib.github.io/rzeczenica/).
+
+### Nadziejewo (Hansfelde)
+
+Tu chodzili do kościoła katolicy z Breńska. [41](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) Ma [własną kronikę](https://adamzorib.github.io/nadziejewo/).
+
+### Czarne (Hammerstein)
+
+Miasto, urząd i targ, na którym zginął posag. [18](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_142_246915) Ma [własną kronikę](https://adamzorib.github.io/czarne/miasto/).
+
+**Kroniki okolicy** [Gockowo](https://adamzorib.github.io/gockowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer z Breńska do młyna
+
+Mapa z 1935 roku. Zaczynamy na szosie, przechodzimy przez wieś i idziemy lasem do Przyrzecza.
+
+### Szosa z Czarnego (Chaussee von Hammerstein)
+
+Tędy szli żołnierze na manewry w 1912 roku. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714) [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Domy przy szosie (Häuser an der Chaussee)
+
+Pierwsze gospodarstwa stoją po obu stronach drogi. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Środek wsi (Dorfmitte)
+
+Odchodzi stąd droga do Gockowa. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Rozstaje (Wegekreuzung)
+
+W prawo Rzeczenica, w lewo młyn. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Most na strudze (Brenziger Fließ)
+
+Mała rzeczka miała nazwę po wsi. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Droga przez las (Waldweg)
+
+W 1899 roku szukano kogoś, kto wybrukuje kawałek tej drogi. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_235_259479)
+
+### Przyrzecze (Ziemermühle)
+
+Młyn i tartak nad Czernicą. Litery „S. W.” znaczą tartak. [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Staw młyński (Mühlenteich)
+
+Woda spadała stąd o metr i dwadzieścia centymetrów i kręciła kołem. [23](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311) [40](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+## Brenzig im Kreis Schlochau
+
+Breńsk, bis 1945 Brenzig, liegt an der Straße von Hammerstein nach Stegers. Der älteste Teil der Siedlung war die Waldmühle an der Zahne, später Ziemermühle. 1615 verlieh sie Dorothea Konarska dem Vater des Müllers Simon Grzanka. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) 1789 hatte „Brensk oder Schüttkathen“ sechs Feuerstellen. [8](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165)
+
+1874 kamen Brenzig, Ziemermühle, Lustingshof und Faulwiese zur Gemeinde Dickhof. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413) 1893 bekam Brenzig eine eigene Lehrerstelle. [24](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=229) Am 26. Februar 1945 wurde das Dorf besetzt. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+Einwohner: 54 im Jahr 1821, 211 im Jahr 1868, 180 im Jahr 1895, 151 im Jahr 1910. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+Zur Familienforschung: Standesamt Hammerstein, 1910 katholisches Kirchspiel Hansfelde, evangelisches Kirchspiel Gotzkau. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Z. Lica, Nazwy miejscowości w gminie Rzeczenica w województwie pomorskim, 2023](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) · PL  
+   S. 165–167 i dalsze hasła: Breńsk założony w 1615 r., zapisy i objaśnienie nazwy; Dzików, Łuszczyn, Przyrzecze (Borowy Młyn 1570). — Opracowanie wtórne · odczyt XII 2026
+
+2. [Słownik geograficzny Królestwa Polskiego, t. I, 1880](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_I/420) · PL  
+   S. 420: Brzęczek, niem. Brenzig, pustkowie w powiecie człuchowskim; 19 domów, 211 mieszkańców (za Licą i atlasem poewangelicku.pl). — Opracowanie wtórne · odczyt XII 2026
+
+3. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 464 (obraz 482): „Trzeci młyn, mila od zamku, Borowy nazwany”, Szymon Grzanka, nadanie Doroty Konarskiej z 1615 r. S. 468: dwaj smolnicy. S. 463: grad. — Odczyt ze skanu · XII 2026
+
+4. [Metryka Koronna, Sigillata 9 (AGAD)](http://agadd.home.net.pl/metrykalia/4/3/sygn.%209/pages/PL_1_4_3-9_0009v.htm) · PL  
+   K. 9v, 20 I 1665: potwierdzenie praw do dwóch młynów w starostwie hamersztyńskim, Michała i Szymona Grzanków. Za kroniką miasta Czarne, przypis 353. — Opracowanie wtórne · odczyt XII 2026
+
+5. [W. Maas, wykaz osad powstałych w Prusach Królewskich, 1958](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) · DE  
+   Nr 443 Brenzig (1615), nr 488 Dickhof (smolarnia, od 1715 także rola), nr 971 Ziemermühle; s. 22 o „wyspie karczunkowej”. Wszystko za Blankem. — Tekst rozpoznany maszynowo · XII 2026
+
+6. [Atlas ewangelickiego Pomorza: Międzybórz](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) · PL  
+   Kataster z 7 III 1773: Wehnershof i Dickhof jako nowe kolonie smolarzy w królewskim lesie. — Opracowanie wtórne · odczyt XII 2026
+
+7. [A. F. Büsching, Magazin für die neue Historie und Geographie, t. IX, 1775](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519) · DE  
+   S. 505: urząd Hammerstein, miejscowości nr 3 „Prenske”, nr 4 „Zimmermühle”, nr 5 „Dickhisen” (zapewne Dickhöfen). — Tekst rozpoznany maszynowo · XII 2026
+
+8. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, Marienwerder 1789, wykaz](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165) · DE  
+   S. 17: „Brensk oder Schüttkathen”, 6 dymów. S. 41 (skan 189): „Dickhöfen oder Theerofen”, 8 dymów. Skan 414: „Ziemer Mühle oder Zimmer Mühle”, 2 dymy. — Odczyt ze skanu · XII 2026
+
+9. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Mapa 1:150 000 z pomiarów 1796–1802: Brenzig, „Ziemermuhle M. u. S. M.”, Dikhofen, „T. O.”. — Odczyt ze skanu · XII 2026
+
+10. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 1, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) · DE  
+   Nr 4642 Brenzig, 54 osoby. Skan 285: Dikhof 17, Klein-Dikhof 10. — Odczyt ze skanu · XII 2026
+
+11. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 5, 1823](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=237) · DE  
+   Nr 987 Zimmermühl: trzy dymy, 22 osoby. — Odczyt ze skanu · XII 2026
+
+12. [Amtsblatt der Königlichen Regierung zu Stettin, 1828, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48) · DE  
+   S. 18: licytacja drewna w leśniczówce Dickhoff 26 lutego 1828 r. Za kroniką Sokola, przypis 178. — Opracowanie wtórne · odczyt XII 2026
+
+13. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1833](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=666) · DE  
+   Terminy sprzedaży drewna na rok 1834, Hammerstein 11 XII 1833: miejsca zbiórek Zimmermühle i Brenzig. — Odczyt ze skanu · XII 2026
+
+14. [E. Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, 1845](https://www.digitale-sammlungen.de/de/view/bsb11121972?page=769) · DE  
+   Brenzig: 12 domów, 100 mieszkańców, parafia Hammerstein. — Tekst rozpoznany maszynowo · XII 2026
+
+15. [Danziger Dampfboot, 31 VIII 1864, nr 203, „Gerichtszeitung”](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up) · DE  
+   „Ein Gaukler und Betrüger”: Laaser Lazarus i małżonkowie Albrecht z Brenzig; wyrok sądu w Schlochau, utrzymany w apelacji. — Odczyt ze skanu · XII 2026
+
+16. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Danzig 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) · DE  
+   S. 126–127, nr 28 Brenzig; s. 128–129, nr 52–53 Dickhof i leśniczówka; s. 146–147, nr 335 Zimmermühl. — Odczyt ze skanu · XII 2026
+
+17. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413) · DE  
+   Wydział powiatowy, 9 IX 1874: Lustingshof, Ziemermühle, Brenzig i Faulwiese połączone z gminą Dickhof. — Odczyt ze skanu · XII 2026
+
+18. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1874, podział na urzędy stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) · DE  
+   Nr 35, Hammerstein: Brenzig, Ziemermühl, Dickhof, Lustingshof jako „Pustkowie”. — Odczyt ze skanu · XII 2026
+
+19. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
+   Kreis Schlochau, nr 20 Dickhof: 462 osoby; Brenzig 22 domy i 197 osób, Ziemermühle 4 i 36. — Odczyt ze skanu · XII 2026
+
+20. [Thorner Presse, III 1886, nr 54](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_054_138995) · DE  
+   Korespondencja ze Schlochau z 2 III: nauczyciel Haß z Dickhof, 50 lat pracy, święto z udziałem dzieci i gminy. — Tekst rozpoznany maszynowo · XII 2026
+
+21. [Thorner Presse, III 1886, nr 53](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_053_138994) · DE  
+   Nauczyciel Haß z Dickhof odznaczony orłem Orderu Domowego Hohenzollernów. — Tekst rozpoznany maszynowo · XII 2026
+
+22. [Atlas ewangelickiego Pomorza: Przyrzecze, cmentarz ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html) · PL  
+   Kataster 1773 (sześciu gospodarzy), nauczyciel Franz Fischer i 99 dzieci w wykazie z 1887 r., nagrobki z lat 1881, 1896 i 1898, dane o Dickhof. — Opracowanie wtórne · odczyt XII 2026
+
+23. [Mitteilungen des Westpreußischen Fischerei-Vereins, ok. 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311) · DE  
+   Zapora w Ziemermühle: spad 1,2 m, koło podsiębierne. — Tekst rozpoznany maszynowo · XII 2026
+
+24. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1893](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=229) · DE  
+   „In Brenzig […] soll die neu gegründete selbstständige Lehrerstelle besetzt werden”, zgłoszenia do 20 kwietnia. — Odczyt ze skanu · XII 2026
+
+25. [Der Gesellige, Graudenz, 21 VI 1894, nr 142](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_142_246915) · DE  
+   Hammerstein, 19 czerwca: kieszonkowcy na targu bydlęcym, skradziony posag córki. Obraz n2. — Odczyt ze skanu · XII 2026
+
+26. [Der Gesellige, Graudenz, 18 VII 1895, nr 166](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443) · DE  
+   Schlochau, 16 lipca: młynarz Matz z Ziemermühle zastrzelił jelenia, „22-Ender”. Obraz n1. — Odczyt ze skanu · XII 2026
+
+27. [Der Gesellige, Graudenz, 23 VII 1895, nr 170](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_170_257451) · DE  
+   Schlochau, 20 lipca: sprostowanie Matza, że 2 lipca to nie on. — Tekst rozpoznany maszynowo · XII 2026
+
+28. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   Kreis Schlochau, nr 20 Dickhof: 434 osoby; Brenzig 22 domy i 180 osób, Ziemermühle 4 i 52. — Odczyt ze skanu · XII 2026
+
+29. [Der Gesellige, Graudenz, 8 IV 1896, nr 82](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_082_257610) · DE  
+   Ogłoszenie nauczyciela i organisty Reschkego z Brenzig o narodzinach dziecka. — Tekst rozpoznany maszynowo · XII 2026
+
+30. [Der Gesellige, Graudenz, 18 VIII 1896, nr 193](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756) · DE  
+   Hammerstein, 14 sierpnia: nocny pożar w Ziemermühl u Augusta Matza. Obraz n2. — Odczyt ze skanu · XII 2026
+
+31. [Der Gesellige, Graudenz, 10 X 1897, nr 238](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762) · DE  
+   Ogłoszenie Reschków z 6 października: mały Erich ma siostrzyczkę. — Tekst rozpoznany maszynowo · XII 2026
+
+32. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1898](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141) · DE  
+   Ogłoszenie Nadrejencji Poczty (Ober-Postdirektion) w Bydgoszczy z 23 III 1898: w Brenzig działa pomoc pocztowa. — Odczyt ze skanu · XII 2026
+
+33. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1898](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=212) · DE  
+   Posada nauczyciela w Brenzig wolna od 1 czerwca. — Odczyt ze skanu · XII 2026
+
+34. [Der Gesellige, Graudenz, X 1899, nr 235](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_235_259479) · DE  
+   Nadleśnictwo Hammerstein szuka wykonawcy bruku, ok. 2200 m² na drodze Brenzig–Ziemermühl. — Tekst rozpoznany maszynowo · XII 2026
+
+35. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
+   S. 110–111, nr 20 Dickhof: 406 osób; Brenzig 23 domy i 157 osób, Ziemermühle 5 i 42, Forsthaus Dickhof 1 i 7. — Odczyt ze skanu · XII 2026
+
+36. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, wyd. 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   S. 52–53, Kreis Schlochau, nr 20 Dickhof: 406 osób, parafie i urząd stanu cywilnego; Brenzig 151 osób. — Odczyt ze skanu · XII 2026
+
+37. [Die Presse, Thorn, IX 1912, nr 216](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714) · DE  
+   Manewry dywizji pod Stegers, następca tronu, kwatery w Brenzig. — Tekst rozpoznany maszynowo · XII 2026
+
+38. [Der Gesellige, Graudenz, 7 XII 1915, nr 286](https://archive.org/details/dlibra.bibliotekaelblaska.pl.286.21070511) · DE  
+   Ogłoszenie Matza z Ziemermühl w czasie wojny. — Tekst rozpoznany maszynowo · XII 2026
+
+39. [Spis szkół Marchii Granicznej, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) · DE  
+   S. 70, nr 48 Brenzig: 19 dzieci; nr 49 Dieckhof: 20 dzieci; jeden związek szkolny. — Odczyt ze skanu · XII 2026
+
+40. [Topographische Karte 1:25 000, arkusz 2268 Stegers, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) · MAPA  
+   Brenzig, Ziemermühle z tartakiem (S. W.), Dickhof, Kl. Dickhof, Lustingshof. — Odczyt ze skanu · XII 2026
+
+41. [M. Vollack, H. Lemke, opisy gmin powiatu Schlochau, strona ziomkostwa](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) · DE  
+   Hasło Hansfelde: katolicy z Brenzig chodzili do kościoła w Hansfelde. — Opracowanie wtórne · odczyt XII 2026
+
+42. [Głos Słupski, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarium walk: Breńsk i Dzików zajęte 26 II 1945. — Tekst rozpoznany maszynowo · XII 2026
+
+43. [M. Fryda, Wspomnienia z lat 1945–1975 mieszkańca Rzeczenicy Jana Grugiela, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=142) · PL  
+   S. 141: napad na podwodę w lesie pod Breńskiem. — Opracowanie wtórne · odczyt XII 2026
+
+44. [Szczeciński Dziennik Wojewódzki, 28 IV 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
+   Brzęczek (Brenzig), przymiotnik „brzęcki”. — Tekst rozpoznany maszynowo · XII 2026
+
+45. [R. Drozd, „Słupskie Studia Historyczne” 5, 1997](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) · PL  
+   Tabela 1, gmina Łoża: Dzików, 40 rodzin polskich i 21 ukraińskich, 14 IX 1947. — Opracowanie wtórne · odczyt XII 2026
+
+46. [Szczeciński Dziennik Wojewódzki, 5 VIII 1948, nr 13](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+   S. 182 (obraz 18), gmina Łoża, gromada nr 2: Dzików, Brzęczek, Zgniłe Łąki, Wesoła, Leśny Młyn. — Odczyt ze skanu · XII 2026
+
+47. [Szczeciński Dziennik Wojewódzki, 5 VI 1950, nr 11, poz. 85](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) · PL  
+   S. 64–65: zmiana nazw, Brzęczek na Breńsk, Leśny Młyn na Przyrzecze, Wesoła na Łuszczyn, Zgniłe Łąki na Sapy. — Odczyt ze skanu · XII 2026
+
+48. [Głos Pomorza, 3 II 1989, nr 31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909) · PL  
+   Punkty biblioteczne w domach prywatnych w Breńsku i Dzikowie. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [P. Furtak, „Breńsk. Blisko i daleko od szosy”, Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) · PL  
+   Reportaż: krowy, pstrągi, koło młyńskie w Przyrzeczu. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) · PL  
+   Sześciogodzinny pożar stodoły w Breńsku. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Dziennik Człuchowski, 9 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) · PL  
+   Roman Osiurak, sołtys od 1981 r. z czteroletnią przerwą. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 IX 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262) · PL  
+   Najpiękniejszy wieniec dożynkowy. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 IX 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577) · PL  
+   Breńsk wygrywa Turniej Sołectw. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [„Skarby wsi niszczeją”, Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) · PL  
+   Sołectwo Breńsk: liczba mieszkańców, sołtys Dorota Dragon. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Atlas ewangelickiego Pomorza: Breńsk, cmentarz ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/brensk-cmentarz.html) · PL  
+   Karta z 1992 r.: 0,24 ha, dwie mogiły, fundamenty muru, drzewa; dane o ludności i parafii. — Opracowanie wtórne · odczyt XII 2026
+
+56. [Raport o stanie Gminy Rzeczenica za 2025 rok](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) · PL  
+   S. 6–8: Breńsk 72, Dzików 15 mieszkańców na 31 XII 2025; sołectwo Breńsk 233. — Sprawdzono ze źródłem · XII 2026
+
+57. [Majonez truskawkowy, zdjęcia wsi Breńsk, Wikimedia Commons, 5 VIII 2022](https://commons.wikimedia.org/wiki/Category:Bre%C5%84sk) · PL  
+   Cztery zdjęcia, licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+58. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Rok 1615 jako początek wsi podają opracowania. Dokument z tego roku znamy tylko z późniejszego streszczenia i dotyczy on młyna. Daty gazet oznaczają dni publikacji. Część gazet niemieckich i wszystkie artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Ksiąg metrykalnych i akt gminy nie przeglądaliśmy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
