@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Najpierw był młyn
 
-Breńsk leży przy szosie z Czarnego do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Do 1945 roku nazywał się Brenzig. Dookoła jest las. Badacz dawnych osad nazwał tutejsze pola wyspą wyrąbaną wśród drzew. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) W tej kronice są też dwaj sąsiedzi z lasu: Dzików i Przyrzecze.
+Breńsk leży przy szosie z Czarnego do Rzeczenicy. Do 1945 roku nazywał się Brenzig. Dookoła jest las. Badacz dawnych osad nazwał tutejsze pola wyspą wyrąbaną wśród drzew. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) W tej kronice są też dwaj sąsiedzi z lasu: Dzików i Przyrzecze.
 
 ### Borowy Młyn
 
@@ -152,7 +152,7 @@ Breńsk i Dzików zajęto 26 lutego 1945 roku. Taką datę podało kalendarium
 
 ### Napad w lesie
 
-Jan Grugiel z Rzeczenicy zapamiętał napad z pierwszych lat po wojnie. Furmanka wiozła Niemców na stację w Czarnem. W lesie koło Breńska napadła ich banda i zastrzeliła konia. Sprawców złapano. [48](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=142)
+Jan Grugiel z Rzeczenicy zapamiętał napad z pierwszych lat po wojnie. [Piekarz Edmund Budzyński](https://adamzorib.github.io/rzeczenica/#piekarz) wiózł Niemców furmanką na stację w Czarnem. W lesie koło Breńska napadła ich banda i zastrzeliła konia. Sprawców złapano. [48](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=142)
 
 ### Nowi sąsiedzi
 
