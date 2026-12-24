@@ -194,7 +194,7 @@ W Przyrzeczu reporter zobaczył na rzece wielkie drewniane koło. Obok stał zn
 
 Jesienią 2000 roku złodzieje pobili stróża stawów w Przyrzeczu i ukradli 400 kilogramów pstrągów. Złapano ich już następnego dnia. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) W październiku 2002 roku w Breńsku spłonęła stodoła. Strażacy z sześciu miejscowości gasili ją sześć godzin. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
 
-W tym samym roku leśniczy z Breńska zostawił strzelbę za drzwiami i wyjechał. Kiedy wrócił, strzelby nie było. Policja znalazła ją ukrytą koło Przechlewa. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+W tym samym roku leśniczy z Breńska zostawił strzelbę za drzwiami i wyjechał. Kiedy wrócił, strzelby nie było. Policja znalazła ją ukrytą koło [Przechlewa](https://adamzorib.github.io/przechlewo/). [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 ### Pierwszy bal
 
