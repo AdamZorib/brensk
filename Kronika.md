@@ -298,6 +298,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 180 | 22 domy. Cała gmina 434. [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 157 | 23 domy. Cała gmina 406. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 151 | Cała gmina 406. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 357 | Spis powszechny. Cała gmina Dickhof, czyli Breńsk, Dzików i Przyrzecze. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 316 | Spis powszechny. Cała gmina Dickhof, czyli Breńsk, Dzików i Przyrzecze. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 303 | Spis powszechny. Cała gmina Dickhof, czyli Breńsk, Dzików i Przyrzecze. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2001 | około 100 | Policzyła rodzina sołtysa. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) |
 | 2010 | 79 | Dzików 21. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) |
 | 2025 | 72 | Dzików 15. [64](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
@@ -334,7 +337,7 @@ W niemieckich wykazach szukaj *Brenzig* i *Dickhof, Kreis Schlochau*. Od 1874 
 
 Urząd stanu cywilnego był w Czarnem, po niemiecku Hammerstein. Katolicy z Breńska należeli w 1910 roku do parafii w Nadziejewie, po niemiecku Hansfelde, a ewangelicy do Gockowa, po niemiecku Gotzkau. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Parafia ewangelicka zmieniała się. W 1885 roku było to Olszanowo, po niemiecku Elsenau, a w latach 1895–1905 Rzeczenica, po niemiecku Stegers. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [67](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -634,7 +637,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 66. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
    S. 482–483, nr 12 „Brenzig”: 179 osób, 19 domów, 103 urodzone na miejscu; w 1867 roku 188 osób. — Odczyt ze skanu · XII 2026
 
-67. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+67. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Dickhof: 1925: 357, 1933: 316, 1939: 303. — Sprawdzono ze źródłem · XII 2026
+
+68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
