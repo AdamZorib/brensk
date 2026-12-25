@@ -46,7 +46,7 @@ Na mapie z 1935 roku, na zachód od młyna, jest w lesie napis „Die Dorfste
 
 ### Dwaj katolicy
 
-W 1773 roku pruscy urzędnicy opisali Dzików: nowa osada w królewskim lesie, sześciu gospodarzy, żyją głównie ze smoły. Wszyscy są luteranami „oprócz dwóch gospodarzy”. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html)
+W 1773 roku pruscy urzędnicy opisali Dzików: nowa osada w królewskim lesie, sześciu gospodarzy, żyją głównie ze smoły. Wszyscy są luteranami „oprócz dwóch gospodarzy”, którzy są katolikami. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html)
 
 ### Sześć dymów
 
@@ -110,7 +110,7 @@ Zawiadomienie w dzienniku urzędowym. [17](https://www.digitale-sammlungen.de/d
 
 ### Pięćdziesiąt lat z dziećmi
 
-W lutym 1886 roku nauczyciel Haß z Dzikowa obchodził pięćdziesięciolecie pracy. Dostał za to order. [20](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_054_138995) [21](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_053_138994) Jego następca miał w jednej klasie 99 dzieci. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html)
+W lutym 1886 roku nauczyciel Haß z Dzikowa obchodził pięćdziesięciolecie pracy. Świętowały z nim dzieci, gmina i inni nauczyciele. Dostał za to order. [20](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_054_138995) [21](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_053_138994) Jego następca miał w jednej klasie 99 dzieci. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html)
 
 ### Własna szkoła
 
