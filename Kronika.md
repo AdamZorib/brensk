@@ -6,9 +6,19 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Breńsk leży przy szosie z Czarnego do Rzeczenicy. Do 1945 roku nazywał się Brenzig. Dookoła jest las. Badacz dawnych osad nazwał tutejsze pola wyspą wyrąbaną wśród drzew. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) W tej kronice są też dwaj sąsiedzi z lasu: Dzików i Przyrzecze.
 
+### Kamienne młoty
+
+Jesienią 1900 roku inspektor szkolny Lettau z [Człuchowa](https://adamzorib.github.io/czluchow/) wysłał do muzeum w Gdańsku zbiór bardzo starych przedmiotów. Zbierać pomagali mu nauczyciele. Były tam kamienne młoty z Dzikowa i dwóch innych wsi, niektóre gładko wypolerowane. Część była mocno zużyta od pracy. Zrobiono je na długo przed narodzinami Chrystusa. [69](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635479/page/n2)
+
+![Młoty dla muzeum](assets/mloty1900.webp)
+
+Gdańska gazeta o zbiorze inspektora Lettaua, 13 października 1900 roku. [69](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635479/page/n2)
+
+To najstarszy ślad ludzi w tych lasach, jaki znamy. Ile młotów znaleziono w samym Dzikowie i kto je znalazł, gazeta nie podała.
+
 ### Borowy Młyn
 
-Najstarszy ślad ludzi w tym miejscu to młyn. W 1570 roku nazywał się Borowy, czyli leśny. Stał nad Czernicą, w dzisiejszym Przyrzeczu. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) O samej wsi Breńsk nikt wtedy jeszcze nie pisał.
+Najstarszy zapisany ślad to młyn. W 1570 roku nazywał się Borowy, czyli leśny. Stał nad Czernicą, w dzisiejszym Przyrzeczu. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) O samej wsi Breńsk nikt wtedy jeszcze nie pisał.
 
 ### Młynarz z papierami
 
@@ -22,7 +32,7 @@ Zapis królewskich urzędników o młynie Szymona Grzanki. Druk z 1938 roku. 
 
 ### Kiedy powstał Breńsk?
 
-W książkach stoi rok 1615. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Ale zapis z tego roku mówi o młynie, a młyn był w Przyrzeczu. Kiedy ktoś pierwszy zamieszkał w samym Breńsku, nie wiemy. Nazwa wsi pojawia się w znanych nam źródłach dopiero w 1775 roku, jako „Prenske”. [7](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519)
+W książkach stoi rok 1615. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Ale zapis z tego roku mówi o młynie, a młyn był w Przyrzeczu. Kiedy ktoś pierwszy zamieszkał w samym Breńsku, nie wiemy. Nazwa wsi pojawia się w znanych nam źródłach dopiero w 1765 roku, w królewskim spisie. Historyk, który go czytał, zapisał ją jako „Benzig”, pewnie z literówką. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99) Dziesięć lat później wydrukowano ją jako „Prenske”. [7](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519)
 
 ### Smoła i dym
 
@@ -76,6 +86,18 @@ Gdańska gazeta opisuje sprawę Albrechtów z Breńska. [15](https://archive.or
 
 W 1821 roku w Breńsku mieszkały 54 osoby. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) W latach sześćdziesiątych XIX wieku naliczono ich już 211, w dziewiętnastu domach. Więcej nie zapisano ani przedtem, ani potem. Szkoła była w Dzikowie. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) W grudniu 1867 roku było tu 188 osób, a w 1871 roku 179. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
+### Uciekli przed wojskiem
+
+We wrześniu 1869 roku sąd w Człuchowie szukał dwudziestu pięciu młodych mężczyzn. Mieli iść do wojska, a wyjechali z Prus bez pozwolenia. Pierwszy na liście był Martin August Heinrich Jeschke z Breńska. Miał 25 lat. Piąty był Johann Friedrich August Henning z Dzikowa. Miał 24 lata. [70](https://archive.org/details/pbc.gda.pl.Nr_038_75432/page/n5)
+
+![Numer 1: Jeschke z Breńska](assets/zbiegowie1869.webp)
+
+Początek listy dwudziestu pięciu poborowych w dzienniku urzędowym. [70](https://archive.org/details/pbc.gda.pl.Nr_038_75432/page/n5)
+
+Rozprawę wyznaczono na 1 grudnia, na dziesiątą rano. Sąd nie wiedział, gdzie są. Zapowiedział, że jeśli nie przyjdą, osądzi ich bez nich. [70](https://archive.org/details/pbc.gda.pl.Nr_038_75432/page/n5) Dokąd wyjechali, nie wiemy.
+
+W 1881 roku podobne wezwanie dostał Johann Julius Richter, urodzony w Breńsku w 1842 roku. On też wyjechał z Niemiec i nie zawiadomił wojska. [71](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=625)
+
 ## 1871–1918 · Kłopoty pana Matza
 
 ### Duży pod małym
@@ -121,6 +143,14 @@ Z ogłoszeń widać, że żył zamożnie. Szukał czeladnika, [26](https://arch
 ![Nocny pożar](assets/pozar1896.webp)
 
 Spłonęły dom z tartakiem, dom robotników i stajnia. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756)
+
+### Nauczycielka do młyna
+
+Matzowie szukali ludzi do pracy przez gazetę. W 1894 roku młynarz chciał kierownika, który „nie boi się żadnej pracy”. Miał znać się trochę na maszynie parowej, pilnować robotników na placu i sprzedawać deski. Płacił trzy marki dziennie. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_269_247867)
+
+W sierpniu 1895 roku pani Matz szukała wychowawczyni dla dwojga dzieci. Starsze miało osiem lat, młodsze pięć i pół. Kandydatka miała być ewangeliczką i umieć grać. Pensja wynosiła 200 marek, pewnie za rok. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_184_257469)
+
+Dwa lata później dziewczynka miała już dziesięć lat, a chłopiec siedem i pół. Teraz potrzebna była nauczycielka z państwowym egzaminem, ale „skromna”. Trzeba było przysłać życiorys, świadectwa i fotografię. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_179_264664)
 
 ### Wojna na papierze
 
@@ -200,6 +230,10 @@ W tym samym roku leśniczy z Breńska zostawił strzelbę za drzwiami i wyjec
 
 Zimą 2001 roku gminny autobus zabrał dzieci z Breńska, Gockowa i Zalesia na bal przebierańców w Rzeczenicy. Przyjechało prawie trzydzieścioro. „Większość z nich nigdy nie uczestniczyła w balu przebierańców”, mówiła organizatorka. Potem ten sam autobus odwiózł je do domu. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
 
+### Głosowanie u siebie
+
+Latem 2007 roku wybierano jednego radnego gminy. Mieszkańcy Breńska, Dzikowa, Gockowa i Zalesia pierwszy raz nie musieli jechać na głosowanie do Rzeczenicy. Lokal wyborczy urządzono w świetlicy w Breńsku. Uprawnionych z czterech wsi było 231. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
+
 ### Mistrzowie
 
 We wrześniu 2007 roku Breńsk miał najładniejszy wieniec na gminnych dożynkach. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82262) Rok później wygrał Turniej Sołectw. Trzeba było między innymi trafić ziemniakiem do celu i szybko biec z lektyką. Rzeczenica i [Pieniężnica](https://adamzorib.github.io/pienieznica/) zostały z tyłu. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577) Wykonawcę wodociągu i kanalizacji dla wsi wybrano dopiero w 2006 roku. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
@@ -228,7 +262,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 III 1773** — Pruski opis Dzikowa. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
-**1775** — Pierwszy znany zapis nazwy wsi: Prenske. [7](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519)
+**1765** — Pierwszy znany zapis nazwy wsi, z literówką: Benzig. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99)
+
+**1775** — Nazwa w druku: Prenske. [7](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519)
 
 **1789** — Breńsk ma sześć dymów. [8](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165)
 
@@ -239,6 +275,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 VIII 1864** — Gazeta opisuje znachora z Czarnego. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
 
 **1867** — 188 mieszkańców. Kilka lat wcześniej było ich 211, najwięcej w spisach. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+
+**6 IX 1869** — Sąd szuka zbiegów z Breńska i Dzikowa. [70](https://archive.org/details/pbc.gda.pl.Nr_038_75432/page/n5)
 
 **9 IX 1874** — Breńsk w gminie Dzików. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413)
 
@@ -254,7 +292,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1896** — Pożar w Przyrzeczu. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756)
 
+**3 VIII 1897** — Pani Matz szuka nauczycielki. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_179_264664)
+
 **6 X 1897** — Mały Erich ma siostrę. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762)
+
+**X 1900** — Kamienne młoty z Dzikowa trafiają do muzeum. [69](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635479/page/n2)
 
 **23 III 1898** — We wsi działa placówka pocztowa. [35](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141)
 
@@ -277,6 +319,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 III 2001** — Reportaż „Blisko i daleko od szosy”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579)
 
 **X 2002** — Stodoła płonie sześć godzin. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
+
+**VII 2007** — Pierwszy lokal wyborczy w Breńsku. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
 
 **IX 2008** — Zwycięstwo w Turnieju Sołectw. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577)
 
@@ -314,6 +358,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Małżonkowie Albrecht** — zagrodnicy, uwierzyli znachorowi
 
 **Laaser Lazarus** — handlarz z Czarnego, skazany za oszustwo
+
+**Martin Jeschke i Johann Henning** — poborowi, których sąd szukał w 1869 roku
 
 **Haß** — nauczyciel w Dzikowie, uczył pięćdziesiąt lat
 
@@ -642,6 +688,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+69. [Danziger Courier, 13 X 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635479/page/n2) · DE  
+   Schlochau, 11 października: inspektor szkolny Lettau wysłał do muzeum w Gdańsku kamienne młoty, także gładzone, z Bergelau, Dickhof i Wehnershof. — Odczyt ze skanu · XII 2026
+
+70. [Oeffentlicher Anzeiger (dodatek do Amtsblatt Marienwerder), 1869, nr 38](https://archive.org/details/pbc.gda.pl.Nr_038_75432/page/n5) · DE  
+   Obwieszczenie 61, sąd w Człuchowie, 6 IX 1869: 25 poborowych, wśród nich Jeschke z Brenzig (nr 1) i Henning z Dickhoff (nr 5); rozprawa 1 grudnia 1869. — Odczyt ze skanu · XII 2026
+
+71. [Oeffentlicher Anzeiger (dodatek do Amtsblatt Marienwerder), 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=625) · DE  
+   Johann Julius Richter, ur. 1 I 1842 w Brenzig, oskarżony o wyjazd z Niemiec bez zawiadomienia wojska; rozprawa we wrześniu 1881. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Der Gesellige (Grudziądz), nr 269, 16 XI 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_269_247867) · DE  
+   Ogłoszenie: A. Matz z Ziemermühle szuka kierownika młyna i tartaku za 3 marki dziennie. — Tekst rozpoznany maszynowo · XII 2026
+
+73. [Der Gesellige (Grudziądz), nr 184, 8 VIII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_184_257469) · DE  
+   Ogłoszenie pani Matz z Ziemermühle: wychowawczyni dla dwojga dzieci, 8 i 5½ roku, pensja 200 marek. — Tekst rozpoznany maszynowo · XII 2026
+
+74. [Der Gesellige (Grudziądz), nr 179, 3 VIII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_179_264664) · DE  
+   Ogłoszenie pani Matz z Ziemermühle: nauczycielka z egzaminem dla dziewczynki 10 lat i chłopca 7½ roku. — Tekst rozpoznany maszynowo · XII 2026
+
+75. [E. Bahr, Die Verwaltungsgebiete Königlich-Preußens 1454–1772, Zeitschrift des Westpreußischen Geschichtsvereins 74, 1938](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99) · DE  
+   S. 100, starostwo Hammerstein, lustracja z 1765 roku: „Benzig, Dickhof, Wehnershof … und Ziemermühle”. — Odczyt ze skanu · XII 2026
+
+76. [Dziennik Bałtycki, dodatek człuchowski, 6 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251) · PL  
+   Wybory uzupełniające do Rady Gminy Rzeczenica: pierwszy raz lokal wyborczy w świetlicy w Breńsku, 231 uprawnionych. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
