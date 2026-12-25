@@ -260,9 +260,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1715** — W Dzikowie obok smolarni powstaje gospodarstwo. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81)
 
-**7 III 1773** — Pruski opis Dzikowa. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
-
 **1765** — Pierwszy znany zapis nazwy wsi, z literówką: Benzig. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99)
+
+**7 III 1773** — Pruski opis Dzikowa. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
 **1775** — Nazwa w druku: Prenske. [7](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519)
 
@@ -296,9 +296,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 X 1897** — Mały Erich ma siostrę. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762)
 
-**X 1900** — Kamienne młoty z Dzikowa trafiają do muzeum. [69](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635479/page/n2)
-
 **23 III 1898** — We wsi działa placówka pocztowa. [35](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141)
+
+**X 1900** — Kamienne młoty z Dzikowa trafiają do muzeum. [69](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635479/page/n2)
 
 **10 IX 1912** — Żołnierze z manewrów nocują we wsi. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714)
 
