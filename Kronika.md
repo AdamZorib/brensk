@@ -206,13 +206,13 @@ Więcej jest nazwisk ze słowem „zaginiony”, bo jedenaście. Co się z nimi
 
 ### Ida szuka brata
 
-Gefrajter Theodor Perlick z Breńska miał 25 lat, kiedy w grudniu 1914 roku zaginął na wojnie. Jesienią 1920 roku jego siostra, Ida Molkenthin, poprosiła sąd w [Czarnem](https://adamzorib.github.io/czarne/), żeby uznał go za zmarłego. Sąd wezwał przez gazetę samego Theodora. Miał się zgłosić najpóźniej 15 grudnia w południe. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEYNTSFWVZ4ACY2WWKBORGOG5YMRK26V?issuepage=8)
+Gefrajter Theodor Perlick z Breńska miał 25 lat, kiedy w grudniu 1914 roku zaginął na wojnie. Jesienią 1920 roku jego siostra, Ida Molkenthin, poprosiła sąd w [Czarnem](https://adamzorib.github.io/czarne/), żeby uznał go za zmarłego. Sąd wezwał przez gazetę samego Theodora. Miał się zgłosić najpóźniej 15 grudnia w południe. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEYNTSFWVZ4ACY2WWKBORGOG5YMRK26V?issuepage=8) Tego samego dnia sąd uznał go za zmarłego. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XLNWCFYFMITUOWUB4WK5ZVJGGQOMVTDU?issuepage=11)
 
 ![Sąd wzywa zaginionego](assets/u_perlick1920.webp)
 
 Początek ogłoszenia sądu w Czarnem. „Brenzig” to Breńsk. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEYNTSFWVZ4ACY2WWKBORGOG5YMRK26V?issuepage=8)
 
-W 1929 roku o to samo poprosił gospodarz Robert Haß. Chodziło o Oskara Haßa, urodzonego w Breńsku w 1881 roku. Nie było o nim wieści od 1918 roku. Kim był dla Roberta, ogłoszenie nie mówi. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2KSCSBM5J7MOLV2PU5IVATOYTE3VK6Z?issuepage=7) Wyroków w obu sprawach nie znaleźliśmy.
+W 1929 roku o to samo poprosił gospodarz Robert Haß. Chodziło o Oskara Haßa, urodzonego w Breńsku w 1881 roku. Nie było o nim wieści od 1918 roku. Kim był dla Roberta, ogłoszenie nie mówi. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2KSCSBM5J7MOLV2PU5IVATOYTE3VK6Z?issuepage=7) Wyroku w tej sprawie nie znaleźliśmy.
 
 ### Szkoła tu i szkoła tam
 
@@ -375,6 +375,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 4 nazwiskach słowo „nie żyje”. [78](https://doi.org/10.5281/zenodo.18330751)
 
 **X 1920** — Sąd wzywa zaginionego Theodora Perlicka. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEYNTSFWVZ4ACY2WWKBORGOG5YMRK26V?issuepage=8)
+
+**15 XII 1920** — Sąd uznaje Theodora Perlicka za zmarłego. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XLNWCFYFMITUOWUB4WK5ZVJGGQOMVTDU?issuepage=11)
 
 **1927** — Dziewiętnaścioro dzieci w szkole. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
@@ -848,6 +850,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [Ks. Paweł Czaplewski, Senatorowie świeccy, podskarbiowie i starostowie Prus Królewskich, 1921](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) · PL  
    S. 97–99: starostowie w Czarnem. Michał Konarski umarł 29 IV 1613 roku, starostwo trzymała po nim wdowa — Odczyt ze skanu · XII 2026
+
+95. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 XII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XLNWCFYFMITUOWUB4WK5ZVJGGQOMVTDU?issuepage=11) · DE  
+   S. 11: wyrok sądu w Czarnem w sprawie Theodora Perlicka. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
