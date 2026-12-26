@@ -228,7 +228,7 @@ Czy Augusta wzięto do wojska, nie wiemy. Nie wiemy też, czy był krewnym wdowy
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 31 wpisów z miejscem Brenzig w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Prenzig. To 30 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 4 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [78](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Ernst Bartz, Friedrich Teske. Z 1917 roku: Johann Perlick, Franz Klawohn. [78](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1915 roku: Ernst Bartz, Friedrich Teske. Z 1917 roku: Johann Perlick, Franz Klawohn. [78](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Więcej jest nazwisk ze słowem „zaginiony”, bo jedenaście. Co się z nimi stało, listy nie mówią. [78](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
