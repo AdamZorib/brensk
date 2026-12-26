@@ -198,6 +198,16 @@ W marcu 1898 roku wieś dostała małą placówkę pocztową. [35](https://www
 
 W listopadzie 1899 roku nadleśnictwo w Czarnem drugi raz szukało kogoś, kto wybrukuje około 2200 metrów kwadratowych drogi z Breńska do młyna w Przyrzeczu. Pracę miał dostać ten, kto zażąda najmniej. Musiał napisać, że zgadza się na wszystkie warunki, i skończyć do 15 marca 1900 roku. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_259_259503/page/n7) Pierwsze ogłoszenie ukazało się w październiku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_235_259479) Pewnie nikogo wtedy nie wybrano. Kto w końcu brukował drogę, nie wiemy.
 
+### Pstrągi i elektryczne światło
+
+W październiku 1906 roku w berlińskiej gazecie ogłoszono sprzedaż „majątku myśliwskiego Ziemermühle nad Zahne”, czyli Przyrzecza nad Czernicą. Było tam około 400 mórg ziemi, duży młyn z tartakiem, kuźnia i gospoda. Dom miał dwanaście pokoi. Było też elektryczne światło. Ogłoszenie zachwalało też polowania i własne ryby, pstrągi i łososie. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44COYVQEQ4MNXKHXP67WMYKFNV7UYMJP?issuepage=8)
+
+![Młyn na sprzedaż](assets/mlyn1906.webp)
+
+Ogłoszenie z 11 października 1906 roku. W szóstym wierszu „elektrische Beleuchtung”, czyli elektryczne światło. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44COYVQEQ4MNXKHXP67WMYKFNV7UYMJP?issuepage=8)
+
+Majątek miał być sprzedany na miejscu, 17 i 18 października, w całości albo w częściach. Jako powód podano chorobę właściciela. Kto się wcześniej zapowiedział, po tego wysyłano wóz na stację. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44COYVQEQ4MNXKHXP67WMYKFNV7UYMJP?issuepage=8) Czy ktoś kupił, nie wiemy. Matz był w Przyrzeczu jeszcze sześć lat później.
+
 ### Kładka bez poręczy
 
 W grudniu 1912 roku do młyna w Przyrzeczu szedł po zmroku gospodarz Ladwig z [Międzyborza](https://adamzorib.github.io/miedzyborz/). Wracał z pracy w kopalni żwiru koło [Bińcza](https://adamzorib.github.io/bincze/) i chciał jeszcze coś załatwić u Matza. Przechodził po kładce nad tamą. Nie było przy niej poręczy. W ciemności spadł do młyńskiego stawu i utonął. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5) Gazeta nazwała jego wieś „Wehnersdorf”, ale to najpewniej Międzybórz.
@@ -207,6 +217,12 @@ W grudniu 1912 roku do młyna w Przyrzeczu szedł po zmroku gospodarz Ladwig 
 Henriette Becker mieszkała w Breńsku do 1867 roku. Jej mąż Jacob był rzemieślnikiem i robił noże. Ona z domu też nazywała się Becker. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XINGR7HSYFLGEA6VN5TQINGU4Q24RTO?issuepage=23) Potem ślad się urywa.
 
 W czerwcu 1913 roku sąd w Czarnem wezwał ją przez gazetę, żeby się zgłosiła. Poprosił o to gospodarz Wilhelm Klawohn z Breńska. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YNY5X3KU62GMWOJNEPSICHMDCUGPKV7M?issuepage=7) Po co mu to było, ogłoszenie nie mówi. 16 stycznia 1914 roku sąd uznał ją za zmarłą. Za dzień śmierci przyjął 31 grudnia 1872 roku. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XINGR7HSYFLGEA6VN5TQINGU4Q24RTO?issuepage=23) To data umowna. Kiedy naprawdę umarła i gdzie, nie wiemy.
+
+### Ślub w Karlsruhe
+
+Wojna trwała od tygodnia. 8 sierpnia 1914 roku August Peter Beltz z Breńska ożenił się w Karlsruhe, na południowym zachodzie Niemiec. Pracował tam na budowach. Żona, Klara Marie Frida Langner, pochodziła z Görlitz. Tego dnia miejscowe gazety zapisały sześć ślubów. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G5DIZATFNPFPTF5X66PF4F7JXWPEWEXB?issuepage=2) [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MHUYOIDQE2TDHCVMLRM3NEG4WTY7XFQK?issuepage=4)
+
+Czy Augusta wzięto do wojska, nie wiemy. Nie wiemy też, czy był krewnym wdowy Karoline Belz, której w 1890 roku zapłacono za utracone pastwisko.
 
 ### Listy strat
 
@@ -230,7 +246,7 @@ W 1929 roku o to samo poprosił gospodarz Robert Haß. Chodziło o Oskara Ha
 
 ### Czterej kupcy i młyn
 
-Młynarz August Matz był w sądowym rejestrze firm od listopada 1905 roku. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19) 16 grudnia 1922 roku zawarto umowę spółki „Ziemermühle”. Tak nazywało się po niemiecku Przyrzecze. Spółka miała kupić majątek młyński z młynem i tartakiem i nim zarządzać. Kierowali nią czterej kupcy. John Neumann oraz Siegfried i Paul Blumenthalowie byli z [Czarnego](https://adamzorib.github.io/czarne/miasto/#johannamuhle). Hellmuth Blumenthal mieszkał pod Berlinem. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVM5CIVAL7RQZ4C6FXAOTPSBY3WQBPYJ?issuepage=27) Czy kupili młyn, nie wiemy. Spółkę wykreślono w maju 1926 roku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EJNSZJDX3L2PYETFYEOTDLCHGBPOJJ3D?issuepage=24) Firma Matza została w rejestrze do lipca 1935 roku. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7B6O2CEWA5TCHWEADVHMA5OJPGPDZIH?issuepage=16)
+Młynarz August Matz był w sądowym rejestrze firm od listopada 1905 roku. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19) 16 grudnia 1922 roku zawarto umowę spółki „Ziemermühle”. Tak nazywało się po niemiecku Przyrzecze. Spółka miała kupić majątek młyński z młynem i tartakiem i nim zarządzać. Kierowali nią czterej kupcy. John Neumann oraz Siegfried i Paul Blumenthalowie byli z [Czarnego](https://adamzorib.github.io/czarne/miasto/#johannamuhle). Hellmuth Blumenthal mieszkał pod Berlinem. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVM5CIVAL7RQZ4C6FXAOTPSBY3WQBPYJ?issuepage=27) Czy kupili młyn, nie wiemy. W sierpniu 1924 roku sąd zapisał, że wszyscy czterej kupcy odeszli z zarządu. Spółką kierował odtąd Paul Heuschele, właściciel majątku z Przyrzecza. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZQY42ERCXGZXITCMBGMQJ5WOJSTT4W3Q?issuepage=12) W lutym 1925 roku wspólnicy uchwalili, że spółkę rozwiązują. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AM3EAWQTHRQI66LEUZU47RJGKXP6OXYZ?issuepage=25) Spółkę wykreślono w maju 1926 roku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EJNSZJDX3L2PYETFYEOTDLCHGBPOJJ3D?issuepage=24) Firma Matza została w rejestrze do lipca 1935 roku. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7B6O2CEWA5TCHWEADVHMA5OJPGPDZIH?issuepage=16)
 
 ### Szkoła tu i szkoła tam
 
@@ -241,6 +257,14 @@ W 1927 roku szkoła w Breńsku miała dziewiętnaścioro dzieci, a w Dzikow
 Kościoła w Breńsku nie było. Katolicy chodzili do [Nadziejewa](https://adamzorib.github.io/nadziejewo/). [45](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) Ewangelicy należeli w 1910 roku do gminy kościelnej w Gockowie. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 Wcześniej było inaczej. Według spisów w 1885 roku ewangelicy z Breńska należeli do [Olszanowa](https://adamzorib.github.io/olszanowo/), a w 1895 i 1905 roku do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W Rzeczenicy parafia powstała dopiero 1 listopada 1894 roku. Tamtejszy pastor obsługiwał też kościół w [Gockowie](https://adamzorib.github.io/gockowo/#parafia1894). [106](https://archive.org/details/pbc.gda.pl.Nr_44_75146/page/n3)
+
+### Zbrodnia na robotnikach
+
+W czasie wojny w powiecie człuchowskim byli polscy robotnicy przymusowi. W październiku 1970 roku komisja, która badała zbrodnie hitlerowskie, szukała przez gazetę świadków. Chodziło przede wszystkim o Polaków, których publicznie powieszono. Komunikat wymienia siedem miejscowości. Są wśród nich Brzęczek i Leśny Młyn. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626)
+
+To najpewniej Breńsk i sąsiednie Przyrzecze. Po wojnie, aż do 1950 roku, nazywały się właśnie tak. [51](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [52](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Na liście są też [Krępsk](https://adamzorib.github.io/krepsk/#robotnicy), [Rychnowy](https://adamzorib.github.io/rychnowy/#egzekucja) i [Gwieździn](https://adamzorib.github.io/gwiezdzin/). [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626)
+
+Kogo powieszono w Breńsku i w Przyrzeczu i kiedy, komunikat nie podaje. Wymienia jednego zabitego, Władysława Wojtczyka, ale nie mówi, w której miejscowości zginął. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) Innej wiadomości o tej zbrodni nie znaleźliśmy. Czy śledztwo coś wyjaśniło, nie wiemy.
 
 ### Luty 1945
 
@@ -394,11 +418,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1900** — Kamienne młoty z Dzikowa trafiają do muzeum. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635479/page/n2)
 
+**X 1906** — Młyn w Przyrzeczu wystawiony na sprzedaż. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44COYVQEQ4MNXKHXP67WMYKFNV7UYMJP?issuepage=8)
+
 **10 IX 1912** — Żołnierze z manewrów nocują we wsi. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714)
 
 **XII 1912** — Ladwig z Międzyborza tonie w młyńskim stawie w Przyrzeczu. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5)
 
 **16 I 1914** — Sąd uznaje zaginioną Henriette Becker za zmarłą. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XINGR7HSYFLGEA6VN5TQINGU4Q24RTO?issuepage=23)
+
+**8 VIII 1914** — August Peter Beltz z Breńska bierze ślub w Karlsruhe. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G5DIZATFNPFPTF5X66PF4F7JXWPEWEXB?issuepage=2)
 
 **1914–1919** — Listy strat z wojny. Przy 4 nazwiskach słowo „nie żyje”. [78](https://doi.org/10.5281/zenodo.18330751)
 
@@ -421,6 +449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 VI 1950** — Brzęczek staje się Breńskiem. [52](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
 
 **1954** — Ziemnica i Dzików w gromadzie Międzybórz. [89](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**16 X 1970** — Komisja szuka przez gazetę świadków publicznych egzekucji Polaków w czasie wojny, także w Brzęczku i Leśnym Młynie. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626)
 
 **1989** — Biblioteka w prywatnym domu. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
 
@@ -918,6 +948,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Amtsblatt der Regierung zu Marienwerder, nr 44, 1894](https://archive.org/details/pbc.gda.pl.Nr_44_75146/page/n3) · DE  
    Ogłoszenie nr 15, dokument z 10 X 1894: nowa parafia ewangelicka w Rzeczenicy. S. 352. Od 1 XI 1894 łączy się z nią Rittersberg i Gockowo, odłączone od Olszanowa. — Odczyt ze skanu · XII 2026
+
+107. [Deutsche Tageszeitung, 11 X 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/44COYVQEQ4MNXKHXP67WMYKFNV7UYMJP?issuepage=8) · DE  
+   S. 8, ogłoszenie banku ziemskiego: „Jagdgut Ziemermühle an der Zahne, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
+
+108. [Badischer Beobachter, 11 VIII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G5DIZATFNPFPTF5X66PF4F7JXWPEWEXB?issuepage=2) · DE  
+   S. 2, śluby w Karlsruhe 8 sierpnia: „August Peter Beltz von Brenzig, Kreis Schlochau (Westpreußen), Bauarbeiter hier”. — Odczyt ze skanu · XII 2026
+
+109. [Der Volksfreund, Karlsruhe, 12 VIII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MHUYOIDQE2TDHCVMLRM3NEG4WTY7XFQK?issuepage=4) · DE  
+   S. 4, ta sama lista ślubów. — Odczyt ze skanu · XII 2026
+
+110. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 IX 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZQY42ERCXGZXITCMBGMQJ5WOJSTT4W3Q?issuepage=12) · DE  
+   S. 12, sąd w Czarnem, 18 sierpnia: Blumenthalowie i Neumann odchodzą, spółką kieruje „Gutsbesitzer Paul Heuschele aus Ziemermühle”. — Odczyt ze skanu · XII 2026
+
+111. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 III 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AM3EAWQTHRQI66LEUZU47RJGKXP6OXYZ?issuepage=25) · DE  
+   S. 25, sąd w Czarnem, 12 marca: spółka „Ziemermühle” rozwiązana uchwałą z 17 lutego 1925 roku. — Odczyt ze skanu · XII 2026
+
+112. [Głos Słupski, nr 288, 16 X 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) · PL  
+   Komisja Badania Zbrodni Hitlerowskich szuka świadków publicznych egzekucji Polaków, między innymi w miejscowościach Brzęczek i Leśny Młyn. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
