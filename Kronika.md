@@ -32,7 +32,9 @@ Zapis królewskich urzędników o młynie Szymona Grzanki. Druk z 1938 roku. 
 
 ### Kiedy powstał Breńsk?
 
-W książkach stoi rok 1615. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Ale zapis z tego roku mówi o młynie, a młyn był w Przyrzeczu. Kiedy ktoś pierwszy zamieszkał w samym Breńsku, nie wiemy. Nazwa wsi pojawia się w znanych nam źródłach dopiero w 1765 roku, w królewskim spisie. Historyk, który go czytał, zapisał ją jako „Benzig”, pewnie z literówką. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99) Dziesięć lat później wydrukowano ją jako „Prenske”. [7](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519)
+W książkach stoi rok 1615. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Ale zapis z tego roku mówi o młynie, a młyn był w Przyrzeczu. Kiedy ktoś pierwszy zamieszkał w samym Breńsku, nie wiemy. Nazwa wsi pojawia się w znanych nam źródłach dopiero 28 października 1758 roku. Starosta Franciszek Weyher dostał wtedy od króla przywilej na tartak nad rzeką „Zarne”, koło wsi „Brentzig”. Pisarz dodał, że taki młyn ludzie nazywają piłą. [105](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) „Zarne” to najpewniej Czernica. Gdzie dokładnie stał ten tartak, nie wiemy.
+
+W 1765 roku wieś jest w królewskim spisie. Historyk, który go czytał, zapisał ją jako „Benzig”, pewnie z literówką. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99) Dziesięć lat później wydrukowano ją jako „Prenske”. [7](https://www.digitale-sammlungen.de/de/view/bsb10358809?page=519)
 
 ### Smoła i dym
 
@@ -236,7 +238,9 @@ W 1927 roku szkoła w Breńsku miała dziewiętnaścioro dzieci, a w Dzikow
 
 ### Do kościoła daleko
 
-Kościoła w Breńsku nie było. Katolicy chodzili do [Nadziejewa](https://adamzorib.github.io/nadziejewo/). [45](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) Ewangelicy należeli w 1910 roku do parafii w Gockowie. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Kościoła w Breńsku nie było. Katolicy chodzili do [Nadziejewa](https://adamzorib.github.io/nadziejewo/). [45](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) Ewangelicy należeli w 1910 roku do gminy kościelnej w Gockowie. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+Wcześniej było inaczej. Według spisów w 1885 roku ewangelicy z Breńska należeli do [Olszanowa](https://adamzorib.github.io/olszanowo/), a w 1895 i 1905 roku do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W Rzeczenicy parafia powstała dopiero 1 listopada 1894 roku. Tamtejszy pastor obsługiwał też kościół w [Gockowie](https://adamzorib.github.io/gockowo/#parafia1894). [106](https://archive.org/details/pbc.gda.pl.Nr_44_75146/page/n3)
 
 ### Luty 1945
 
@@ -334,7 +338,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1715** — W Dzikowie obok smolarni powstaje gospodarstwo. [5](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=81)
 
-**1765** — Pierwszy znany zapis nazwy wsi, z literówką: Benzig. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99)
+**28 X 1758** — Przywilej na tartak koło wsi „Brentzig”. To najstarszy znany nam zapis nazwy. [105](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
+
+**1765** — Breńsk w królewskim spisie, z literówką: Benzig. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99)
 
 **7 III 1773** — Pruski opis Dzikowa. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
@@ -443,7 +449,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1789 | 6 dymów | Dzików 8, młyn 2. [8](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165) |
 | 1821 | 54 | Dzików 27, młyn 22. [10](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) [11](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=237) |
 | 1845 | 100 | 12 domów. [14](https://www.digitale-sammlungen.de/de/view/bsb11121972?page=769) |
-| przed 1867 | 211 | 19 domów. 200 ewangelików, 11 katolików. Druk z 1868 roku. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
+| 1864 | 211 | 19 domów. 200 ewangelików, 11 katolików. Druk z 1868 roku. [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
 | 1867 | 188 | Spis powszechny. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1871 | 179 | 19 domów. 161 ewangelików, 15 katolików. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1885 | 197 | 22 domy. Cała gmina 462 osoby. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
@@ -529,7 +535,7 @@ Napis w środku lasu. Nie wiemy, jaka to była wieś. [44](http://maps.mapywig.
 
 ### Gockowo (Gotzkau)
 
-Parafia ewangelików z Breńska w 1910 roku. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ma [własną kronikę](https://adamzorib.github.io/gockowo/).
+Do tutejszego kościoła spis z 1910 roku przypisał ewangelików z Breńska. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ma [własną kronikę](https://adamzorib.github.io/gockowo/).
 
 ### Rzeczenica (Stegers)
 
@@ -906,6 +912,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 VII 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7B6O2CEWA5TCHWEADVHMA5OJPGPDZIH?issuepage=16) · DE  
    S. 16, sąd w Czarnem, 17 VII 1935: firma „August Matz in Ziemermühle” wykreślona. — Odczyt ze skanu · XII 2026
+
+105. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) · ŁAC  
+   S. 108, wpis 2: przywilej na tartak „vulgo Piła” nad rzeką „Zarne” koło wsi „Brentzig” dla starosty Franciszka Weyhera. Data na s. 105: „Die XXVIII” tego samego miesiąca, 1758. Październik podajemy za kroniką miasta Czarne. — Odczyt ze skanu · XII 2026
+
+106. [Amtsblatt der Regierung zu Marienwerder, nr 44, 1894](https://archive.org/details/pbc.gda.pl.Nr_44_75146/page/n3) · DE  
+   Ogłoszenie nr 15, dokument z 10 X 1894: nowa parafia ewangelicka w Rzeczenicy. S. 352. Od 1 XI 1894 łączy się z nią Rittersberg i Gockowo, odłączone od Olszanowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
