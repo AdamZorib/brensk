@@ -142,6 +142,10 @@ W lipcu 1895 roku ta sama gazeta doniosła, że młynarz August Matz z Przyrz
 
 Po kilku dniach gazeta wydrukowała sprostowanie. Przysłał je sam Matz. Jelenia zastrzelił nie on, tylko jego księgowy, pan Wolter. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_170_257451)
 
+### Wojna na papierze
+
+W 1895 roku czasopismo dla wojskowych wydrukowało zadanie dla oficerów. Oddział nocuje w Breńsku, a o 9.20 rusza szosą na Czarne. Co ma zrobić dowódca? [29](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=180) To było tylko ćwiczenie z książki. Prawdziwe wojska przyszły później.
+
 ### Uczeń, który dobrze strzela
 
 Rok po sprawie jelenia Matz szukał ucznia. Miał mu pomagać w handlu drewnem, w młynie i w gospodarstwie. Kandydat powinien być ewangelikiem, zamożnym, energicznym i po dobrej szkole. Musiał umieć sprzedawać deski i pilnować ludzi. Miał też być „dobrym strzelcem”. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_155_257718/page/n6)
@@ -169,10 +173,6 @@ Z ogłoszeń widać, że żył zamożnie. Szukał czeladnika, [26](https://arch
 ![Nocny pożar](assets/pozar1896.webp)
 
 Spłonęły dom z tartakiem, dom robotników i stajnia. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756)
-
-### Wojna na papierze
-
-W 1895 roku czasopismo dla wojskowych wydrukowało zadanie dla oficerów. Oddział nocuje w Breńsku, a o 9.20 rusza szosą na Czarne. Co ma zrobić dowódca? [29](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=180) To było tylko ćwiczenie z książki. Prawdziwe wojska przyszły później.
 
 ### Mały Erich
 
