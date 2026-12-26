@@ -70,6 +70,10 @@ Właściciel dóbr ogłaszał terminy z góry. Na 1834 rok kupcy mieli przyjś�
 
 W ostatniej kolumnie są miejsca zbiórek, wśród nich Zimmermühle i Brenzig. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=666)
 
+### Trzy osoby ze 168
+
+Pod koniec 1861 roku pruska statystyka policzyła [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). [Zbór w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci) miał 168 osób, ale tylko 27 z nich mieszkało w mieście. Reszta żyła gdzie indziej, niektórzy daleko, w [Debrznie](https://adamzorib.github.io/debrzno/) albo w Koszalinie. Trzy osoby były z Breńska. [78](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
+
 ### Wielki ogień
 
 W 1864 roku gdańska gazeta opisała sprawę z sądu. Żona zagrodnika Albrechta z Breńska miała wysypkę. Zapytała o radę Laasera Lazarusa, handlarza z Czarnego. Usłyszała, że chorobę zadali jej źli ludzie. Ciało odpadnie jej od kości, a potem zachoruje mąż i bydło. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
@@ -134,6 +138,16 @@ W lipcu 1895 roku ta sama gazeta doniosła, że młynarz August Matz z Przyrz
 
 Po kilku dniach gazeta wydrukowała sprostowanie. Przysłał je sam Matz. Jelenia zastrzelił nie on, tylko jego księgowy, pan Wolter. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_170_257451)
 
+### Uczeń, który dobrze strzela
+
+Rok po sprawie jelenia Matz szukał ucznia. Miał mu pomagać w handlu drewnem, w młynie i w gospodarstwie. Kandydat powinien być ewangelikiem, zamożnym, energicznym i po dobrej szkole. Musiał umieć sprzedawać deski i pilnować ludzi. Miał też być „dobrym strzelcem”. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_155_257718/page/n6)
+
+![„Lehrling, guter Schütze”](assets/u_uczen1896.webp)
+
+Po polsku: uczeń, dobry strzelec. Ogłoszenie młynarza Matza z Ziemermühl, czyli Przyrzecza. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_155_257718/page/n6)
+
+Mieszkanie i jedzenie dostawał za darmo, ale o pranie musiał zadbać sam. Pensję Matz obiecywał dopiero po roku. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_155_257718/page/n6)
+
 ### Ogień w młynie
 
 W sierpniu 1896 roku w Przyrzeczu wybuchł nocny pożar. Matz stracił dom z tartakiem, dom robotników, stajnię i duży zapas drewna. Drewno nie było ubezpieczone. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756) Tartak odbudowano, bo jest na mapie z 1935 roku. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) Jeszcze w 1915 roku młynarz dawał ogłoszenia do gazety. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.286.21070511)
@@ -160,9 +174,21 @@ W 1895 roku czasopismo dla wojskowych wydrukowało zadanie dla oficerów. Oddz
 
 W październiku 1897 roku nauczyciel Reschke i jego żona ogłosili w gazecie: „Dzisiaj o trzeciej rano nasz mały Erich dostał, z Bożą pomocą, zdrową i silną siostrzyczkę”. Był to 6 października. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762) Erich miał wtedy najpewniej półtora roku. On też urodził się w środku nocy. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_082_257610) Osiem miesięcy później posada w Breńsku znów była wolna. [36](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=212)
 
+### Burza przed świętami
+
+20 maja 1899 roku, w sobotę przed Zielonymi Świątkami, nad Pomorzem przeszła burza. Gazeta ze Szczecina wyliczyła, co spłonęło od piorunów. W Breńsku był to jeden budynek. Na drodze koło Czarnego piorun zabił konia gospodarza Berndta. [80](https://archive.org/details/jbc.bj.uj.edu.pl.0204_NDIGCZAS042923_110126627/page/n1) Czyj był budynek w Breńsku, gazeta nie podała.
+
+### Kto wybrukuje drogę do młyna?
+
+W listopadzie 1899 roku nadleśnictwo w Czarnem drugi raz szukało kogoś, kto wybrukuje około 2200 metrów kwadratowych drogi z Breńska do młyna w Przyrzeczu. Pracę miał dostać ten, kto zażąda najmniej. Musiał napisać, że zgadza się na wszystkie warunki, i skończyć do 15 marca 1900 roku. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_259_259503/page/n7) Pierwsze ogłoszenie ukazało się w październiku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_235_259479) Pewnie nikogo wtedy nie wybrano. Kto w końcu brukował drogę, nie wiemy.
+
 ### Poczta i następca tronu
 
 W marcu 1898 roku wieś dostała małą placówkę pocztową. [35](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141) 10 września 1912 roku przeszły tędy manewry. Padało cały dzień. Niemiecki następca tronu długo stał samochodem na rynku w Czarnem, bo w wąskiej ulicy nie mógł minąć artylerii. Żołnierzy było około pięciu tysięcy. Jedni nocowali potem w domach w Breńsku i sąsiednich wsiach, inni pod gołym niebem koło Breńska. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714) Czy książę też tędy przejechał, gazeta nie pisze.
+
+### Kładka bez poręczy
+
+W grudniu 1912 roku do młyna w Przyrzeczu szedł po zmroku gospodarz Ladwig z [Międzyborza](https://adamzorib.github.io/miedzyborz/). Wracał z pracy w kopalni żwiru koło [Bińcza](https://adamzorib.github.io/bincze/) i chciał jeszcze coś załatwić u Matza. Przechodził po kładce nad tamą. Nie było przy niej poręczy. W ciemności spadł do młyńskiego stawu i utonął. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5) Gazeta nazwała jego wieś „Wehnersdorf”, ale to najpewniej Międzybórz.
 
 ### Listy strat
 
@@ -280,6 +306,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 XII 1833** — Kalendarz sprzedaży drewna. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=666)
 
+**koniec 1861** — Trzy osoby ze wsi należą do zboru baptystów w Czarnem. [78](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
+
 **31 VIII 1864** — Gazeta opisuje znachora z Czarnego. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
 
 **1867** — 188 mieszkańców. Kilka lat wcześniej było ich 211, najwięcej w spisach. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
@@ -298,6 +326,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 VII 1895** — Księgowy Wolter strzela do jelenia. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_170_257451)
 
+**4 VII 1896** — Matz ogłasza, że szuka ucznia, który dobrze strzela. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_155_257718/page/n6)
+
 **VIII 1896** — Pożar w Przyrzeczu. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756)
 
 **3 VIII 1897** — Pani Matz szuka nauczycielki. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_179_264664)
@@ -306,9 +336,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 III 1898** — We wsi działa placówka pocztowa. [35](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141)
 
+**20 V 1899** — Od pioruna płonie budynek. [80](https://archive.org/details/jbc.bj.uj.edu.pl.0204_NDIGCZAS042923_110126627/page/n1)
+
+**XI 1899** — Drugie ogłoszenie o brukowaniu drogi do młyna. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_259_259503/page/n7)
+
 **X 1900** — Kamienne młoty z Dzikowa trafiają do muzeum. [69](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635479/page/n2)
 
 **10 IX 1912** — Żołnierze z manewrów nocują we wsi. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714)
+
+**XII 1912** — Ladwig z Międzyborza tonie w młyńskim stawie w Przyrzeczu. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 4 nazwiskach słowo „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
 
@@ -725,6 +761,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 31 wpisów z miejscem Brenzig, Kreis Schlochau, 30 różnych nazwisk z imieniem, 4 ze słowem „tot”. Także z przekręconą nazwą, na przykład Prenzig. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+78. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
+   S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym 3 w Brenzig — Odczyt ze skanu · XII 2026
+
+79. [Der Gesellige (Grudziądz), nr 155, 4 VII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_155_257718/page/n6) · DE  
+   Ogłoszenie nr 687: A. Matz z Ziemermühl szuka ucznia do handlu drewnem, młyna i gospodarstwa — Odczyt ze skanu · XII 2026
+
+80. [Stettiner Zeitung, nr 196, 25 V 1899](https://archive.org/details/jbc.bj.uj.edu.pl.0204_NDIGCZAS042923_110126627/page/n1) · DE  
+   „Provinzielle Umschau”: szkody od burzy w sobotę przed Zielonymi Świątkami — Odczyt ze skanu · XII 2026
+
+81. [Der Gesellige (Grudziądz), nr 259, 3 XI 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_259_259503/page/n7) · DE  
+   Ogłoszenie nr 6366: to samo zlecenie drugi raz, oferty do 17 listopada — Odczyt ze skanu · XII 2026
+
+82. [„Die Presse”, Toruń, nr 299, XII 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5) · DE  
+   Wiadomość z Czarnego z 17 grudnia: Ladwig z Wehnersdorf utonął w stawie młyna Matza w Zimmermühle — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
