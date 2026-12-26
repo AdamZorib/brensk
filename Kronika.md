@@ -112,6 +112,10 @@ We wrześniu 1874 roku ogłoszono, że Breńsk, młyn i dwie małe osady poł�
 
 Zawiadomienie w dzienniku urzędowym. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413)
 
+### Koniec starych praw do lasu
+
+Gospodarze z Breńska od dawna mogli korzystać z lasu dóbr [Czarne](https://adamzorib.github.io/czarne/). Paśli tam zwierzęta, brali drewno na opał i na budowę, grabili ściółkę. W czerwcu 1884 roku urząd ogłosił, że te prawa zostaną wykupione. [83](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E2ZLGIKFEDXCSJDWBQPQPF2SXQCNZQJV?issuepage=7) Za utracone pastwisko należały się pieniądze. Pod koniec 1890 roku wdowie Karoline Belz i jej dzieciom przyznano 1250 marek. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Karl Bartz miał dostać 1090 marek, najpewniej też za pastwisko. [85](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15)
+
 ### Pięćdziesiąt lat z dziećmi
 
 W lutym 1886 roku nauczyciel Haß z Dzikowa obchodził pięćdziesięciolecie pracy. Świętowały z nim dzieci, gmina i inni nauczyciele. Dostał za to order. [20](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_054_138995) [21](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_053_138994) Jego następca miał w jednej klasie 99 dzieci. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html)
@@ -199,6 +203,16 @@ Na listach z 1915 roku: Ernst Bartz, Friedrich Teske. Z 1917 roku: Johann Pe
 Więcej jest nazwisk ze słowem „zaginiony”, bo jedenaście. Co się z nimi stało, listy nie mówią. [77](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Dziewiętnaścioro uczniów
+
+### Ida szuka brata
+
+Gefrajter Theodor Perlick z Breńska miał 25 lat, kiedy w grudniu 1914 roku zaginął na wojnie. Jesienią 1920 roku jego siostra, Ida Molkenthin, poprosiła sąd w [Czarnem](https://adamzorib.github.io/czarne/), żeby uznał go za zmarłego. Sąd wezwał przez gazetę samego Theodora. Miał się zgłosić najpóźniej 15 grudnia w południe. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEYNTSFWVZ4ACY2WWKBORGOG5YMRK26V?issuepage=8)
+
+![Sąd wzywa zaginionego](assets/u_perlick1920.webp)
+
+Początek ogłoszenia sądu w Czarnem. „Brenzig” to Breńsk. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEYNTSFWVZ4ACY2WWKBORGOG5YMRK26V?issuepage=8)
+
+W 1929 roku o to samo poprosił gospodarz Robert Haß. Chodziło o Oskara Haßa, urodzonego w Breńsku w 1881 roku. Nie było o nim wieści od 1918 roku. Kim był dla Roberta, ogłoszenie nie mówi. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2KSCSBM5J7MOLV2PU5IVATOYTE3VK6Z?issuepage=7) Wyroków w obu sprawach nie znaleźliśmy.
 
 ### Szkoła tu i szkoła tam
 
@@ -316,6 +330,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 IX 1874** — Breńsk w gminie Dzików. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413)
 
+**VI 1884** — Urząd ogłasza wykup praw do lasu. [83](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E2ZLGIKFEDXCSJDWBQPQPF2SXQCNZQJV?issuepage=7)
+
 **28 II 1886** — Nauczyciel Haß świętuje pięćdziesiąt lat pracy. [20](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_054_138995)
 
 **1893** — Pierwsza posada nauczyciela w Breńsku. [24](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=229)
@@ -348,7 +364,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 4 nazwiskach słowo „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
 
+**X 1920** — Sąd wzywa zaginionego Theodora Perlicka. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEYNTSFWVZ4ACY2WWKBORGOG5YMRK26V?issuepage=8)
+
 **1927** — Dziewiętnaścioro dzieci w szkole. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**V 1929** — Sąd wzywa zaginionego Oskara Haßa. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2KSCSBM5J7MOLV2PU5IVATOYTE3VK6Z?issuepage=7)
 
 **26 II 1945** — Zajęcie Breńska i Dzikowa. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -776,6 +796,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [„Die Presse”, Toruń, nr 299, XII 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5) · DE  
    Wiadomość z Czarnego z 17 grudnia: Ladwig z Wehnersdorf utonął w stawie młyna Matza w Zimmermühle — Odczyt ze skanu · XII 2026
+
+83. [Deutscher Reichsanzeiger, 5 VI 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E2ZLGIKFEDXCSJDWBQPQPF2SXQCNZQJV?issuepage=7) · DE  
+   S. 7: ogłoszenie o wykupie praw do lasu dóbr Czarne — Odczyt ze skanu · XII 2026
+
+84. [Deutscher Reichsanzeiger, 27 XII 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) · DE  
+   S. 8: odszkodowanie dla wdowy Belz za prawo wypasu — Odczyt ze skanu · XII 2026
+
+85. [Deutscher Reichsanzeiger, 7 III 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15) · DE  
+   S. 15: odszkodowanie dla Karla Bartza z Breńska — Odczyt ze skanu · XII 2026
+
+86. [Deutscher Reichsanzeiger, 16 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEYNTSFWVZ4ACY2WWKBORGOG5YMRK26V?issuepage=8) · DE  
+   S. 8: wezwanie sądu w Czarnem do Theodora Perlicka — Odczyt ze skanu · XII 2026
+
+87. [Deutscher Reichsanzeiger, 16 V 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2KSCSBM5J7MOLV2PU5IVATOYTE3VK6Z?issuepage=7) · DE  
+   S. 7: wezwanie sądu do Oskara Haßa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
