@@ -226,6 +226,10 @@ Początek ogłoszenia sądu w Czarnem. „Brenzig” to Breńsk. [87](https://w
 
 W 1929 roku o to samo poprosił gospodarz Robert Haß. Chodziło o Oskara Haßa, urodzonego w Breńsku w 1881 roku. Nie było o nim wieści od 1918 roku. Kim był dla Roberta, ogłoszenie nie mówi. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2KSCSBM5J7MOLV2PU5IVATOYTE3VK6Z?issuepage=7) Wyroku w tej sprawie nie znaleźliśmy.
 
+### Czterej kupcy i młyn
+
+Młynarz August Matz był w sądowym rejestrze firm od listopada 1905 roku. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19) 16 grudnia 1922 roku zawarto umowę spółki „Ziemermühle”. Tak nazywało się po niemiecku Przyrzecze. Spółka miała kupić majątek młyński z młynem i tartakiem i nim zarządzać. Kierowali nią czterej kupcy. John Neumann oraz Siegfried i Paul Blumenthalowie byli z [Czarnego](https://adamzorib.github.io/czarne/miasto/#johannamuhle). Hellmuth Blumenthal mieszkał pod Berlinem. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVM5CIVAL7RQZ4C6FXAOTPSBY3WQBPYJ?issuepage=27) Czy kupili młyn, nie wiemy. Spółkę wykreślono w maju 1926 roku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EJNSZJDX3L2PYETFYEOTDLCHGBPOJJ3D?issuepage=24) Firma Matza została w rejestrze do lipca 1935 roku. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7B6O2CEWA5TCHWEADVHMA5OJPGPDZIH?issuepage=16)
+
 ### Szkoła tu i szkoła tam
 
 W 1927 roku szkoła w Breńsku miała dziewiętnaścioro dzieci, a w Dzikowie dwadzieścioro. W każdej uczył jeden nauczyciel. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) Dwa lata wcześniej cała gmina liczyła 359 osób. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/przyrzecze-cmentarz.html) Mieszkali w siedmiu osadach, daleko od siebie. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
@@ -395,6 +399,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1920** — Sąd wzywa zaginionego Theodora Perlicka. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IEYNTSFWVZ4ACY2WWKBORGOG5YMRK26V?issuepage=8)
 
 **15 XII 1920** — Sąd uznaje Theodora Perlicka za zmarłego. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XLNWCFYFMITUOWUB4WK5ZVJGGQOMVTDU?issuepage=11)
+
+**16 XII 1922** — Umowa spółki, która ma kupić młyn w Przyrzeczu. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVM5CIVAL7RQZ4C6FXAOTPSBY3WQBPYJ?issuepage=27)
 
 **1927** — Dziewiętnaścioro dzieci w szkole. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
@@ -888,6 +894,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Deutscher Reichsanzeiger, 21 I 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XINGR7HSYFLGEA6VN5TQINGU4Q24RTO?issuepage=23) · DE  
    S. 23: wyrok z 16 stycznia i umowna data śmierci. — Odczyt ze skanu · XII 2026
+
+101. [Deutscher Reichsanzeiger, 6 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19) · DE  
+   S. 19, sąd w Czarnem, wpis z 27 XI 1905: firma młynarza Augusta Matza z Ziemermühle. — Odczyt ze skanu · XII 2026
+
+102. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 V 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVM5CIVAL7RQZ4C6FXAOTPSBY3WQBPYJ?issuepage=27) · DE  
+   S. 27, sąd w Czarnem: „Ziemermühle Grundstücks-Gesellschaft”, umowa z 16 XII 1922, kupno i zarząd majątkiem młyńskim. — Odczyt ze skanu · XII 2026
+
+103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 29 V 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EJNSZJDX3L2PYETFYEOTDLCHGBPOJJ3D?issuepage=24) · DE  
+   S. 24, sąd w Czarnem, 14 V 1926: spółka Ziemermühle wykreślona. — Odczyt ze skanu · XII 2026
+
+104. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 VII 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7B6O2CEWA5TCHWEADVHMA5OJPGPDZIH?issuepage=16) · DE  
+   S. 16, sąd w Czarnem, 17 VII 1935: firma „August Matz in Ziemermühle” wykreślona. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
