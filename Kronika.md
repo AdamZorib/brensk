@@ -186,6 +186,10 @@ Spłonęły dom z tartakiem, dom robotników i stajnia. [32](https://archive.o
 
 W październiku 1897 roku nauczyciel Reschke i jego żona ogłosili w gazecie: „Dzisiaj o trzeciej rano nasz mały Erich dostał, z Bożą pomocą, zdrową i silną siostrzyczkę”. Był to 6 października. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762) Erich miał wtedy najpewniej półtora roku. On też urodził się w środku nocy. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_082_257610) Od 1 czerwca 1898 roku posada w Breńsku znów była wolna. [36](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=212)
 
+### Poczta i następca tronu
+
+W marcu 1898 roku wieś dostała małą placówkę pocztową. [35](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141) 10 września 1912 roku przeszły tędy manewry. Padało cały dzień. Niemiecki następca tronu długo stał samochodem na rynku w Czarnem, bo w wąskiej ulicy nie mógł minąć artylerii. Żołnierzy było około pięciu tysięcy. Jedni nocowali potem w domach w Breńsku i sąsiednich wsiach, inni pod gołym niebem koło Breńska. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714) Czy książę też tędy przejechał, gazeta nie pisze.
+
 ### Burza przed świętami
 
 20 maja 1899 roku, w sobotę przed Zielonymi Świątkami, nad Pomorzem przeszła burza. Gazeta ze Szczecina wyliczyła, co spłonęło od piorunów. W Breńsku był to jeden budynek. Na drodze koło Czarnego piorun zabił konia gospodarza Berndta. [81](https://archive.org/details/jbc.bj.uj.edu.pl.0204_NDIGCZAS042923_110126627/page/n1) Czyj był budynek w Breńsku, gazeta nie podała.
@@ -193,10 +197,6 @@ W październiku 1897 roku nauczyciel Reschke i jego żona ogłosili w gazeci
 ### Kto wybrukuje drogę do młyna?
 
 W listopadzie 1899 roku nadleśnictwo w Czarnem drugi raz szukało kogoś, kto wybrukuje około 2200 metrów kwadratowych drogi z Breńska do młyna w Przyrzeczu. Pracę miał dostać ten, kto zażąda najmniej. Musiał napisać, że zgadza się na wszystkie warunki, i skończyć do 15 marca 1900 roku. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_259_259503/page/n7) Pierwsze ogłoszenie ukazało się w październiku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_235_259479) Pewnie nikogo wtedy nie wybrano. Kto w końcu brukował drogę, nie wiemy.
-
-### Poczta i następca tronu
-
-W marcu 1898 roku wieś dostała małą placówkę pocztową. [35](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141) 10 września 1912 roku przeszły tędy manewry. Padało cały dzień. Niemiecki następca tronu długo stał samochodem na rynku w Czarnem, bo w wąskiej ulicy nie mógł minąć artylerii. Żołnierzy było około pięciu tysięcy. Jedni nocowali potem w domach w Breńsku i sąsiednich wsiach, inni pod gołym niebem koło Breńska. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714) Czy książę też tędy przejechał, gazeta nie pisze.
 
 ### Kładka bez poręczy
 
