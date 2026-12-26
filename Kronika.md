@@ -22,7 +22,7 @@ Najstarszy zapisany ślad to młyn. W 1570 roku nazywał się Borowy, czyli le
 
 ### Młynarz z papierami
 
-W 1615 roku młyn dostał ojciec Szymona Grzanki. Nadała go Dorota Konarska, żona wojewody pomorskiego, która trzymała wtedy [starostwo](https://adamzorib.github.io/czarne/slownik.html#starosta) w Czarnem. Nadała „wiecznemi czasy”. Potwierdzili to dwaj królowie: Zygmunt III i Władysław IV. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W 1615 roku młyn dostał ojciec Szymona Grzanki. Nadała go Dorota Konarska, wdowa po wojewodzie pomorskim, [94](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) która trzymała wtedy [starostwo](https://adamzorib.github.io/czarne/slownik.html#starosta) w Czarnem. Nadała „wiecznemi czasy”. Potwierdzili to dwaj królowie: Zygmunt III i Władysław IV. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 Według tych papierów młynarz miał płacić od młyna, 36 [morgów](https://adamzorib.github.io/czarne/slownik.html#morga) roli i pięciu morgów łąk „po fl. 8”. W 1664 roku królewscy urzędnicy zapisali, co mówią papiery. A potem dopisali, co jest naprawdę: „Teraz jednak płaci co rok” trzydzieści [florenów](https://adamzorib.github.io/czarne/slownik.html#floren). Za to nie oddawał nic innego i nie karmił zamkowych wieprzy. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Dwa miesiące później król jeszcze raz potwierdził prawa Szymona. [4](http://agadd.home.net.pl/metrykalia/4/3/sygn.%209/pages/PL_1_4_3-9_0009v.htm)
 
@@ -845,6 +845,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) · PL  
    S. 2: wynik wyborów uzupełniających do Rady Gminy Rzeczenica, rozmowa z nowym radnym. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Ks. Paweł Czaplewski, Senatorowie świeccy, podskarbiowie i starostowie Prus Królewskich, 1921](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) · PL  
+   S. 97–99: starostowie w Czarnem. Michał Konarski umarł 29 IV 1613 roku, starostwo trzymała po nim wdowa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
