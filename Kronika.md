@@ -168,7 +168,7 @@ W marcu 1898 roku wieś dostała małą placówkę pocztową. [35](https://www
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 31 wpisów z miejscem Brenzig w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Prenzig. To 30 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 4 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Ernst Bartz, Friedrich Teske. Z 1917 roku: Johann Perlick, Franz Klawohn. [77](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1915 roku: Ernst Bartz, Friedrich Teske. Z 1917 roku: Johann Perlick, Franz Klawohn. [77](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Więcej jest nazwisk ze słowem „zaginiony”, bo jedenaście. Co się z nimi stało, listy nie mówią. [77](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -724,7 +724,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wybory uzupełniające do Rady Gminy Rzeczenica: pierwszy raz lokal wyborczy w świetlicy w Breńsku, 231 uprawnionych. — Tekst rozpoznany maszynowo · XII 2026
 
 77. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 31 wpisów z miejscem Brenzig, Kreis Schlochau, 30 różnych nazwisk z imieniem, 4 ze słowem „tot”. Także z przekręconą nazwą, na przykład Prenzig. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 31 wpisów z miejscem Brenzig, Kreis Schlochau, 30 różnych nazwisk z imieniem, 4 ze słowem „tot”. Także z przekręconą nazwą, na przykład Prenzig. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
