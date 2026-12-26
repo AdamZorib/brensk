@@ -152,6 +152,14 @@ Po polsku: uczeń, dobry strzelec. Ogłoszenie młynarza Matza z Ziemermühl, c
 
 Mieszkanie i jedzenie dostawał za darmo, ale o pranie musiał zadbać sam. Pensję Matz obiecywał dopiero po roku. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_155_257718/page/n6)
 
+### Nauczycielka do młyna
+
+Matzowie szukali ludzi do pracy przez gazetę. W 1894 roku młynarz chciał kierownika, który „nie boi się żadnej pracy”. Miał znać się trochę na maszynie parowej, pilnować robotników na placu i sprzedawać deski. Płacił trzy marki dziennie. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_269_247867)
+
+W sierpniu 1895 roku pani Matz szukała wychowawczyni dla dwojga dzieci. Starsze miało osiem lat, młodsze pięć i pół. Kandydatka miała być ewangeliczką i umieć grać. Pensja wynosiła 200 marek, pewnie za rok. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_184_257469)
+
+Dwa lata później dziewczynka miała już dziesięć lat, a chłopiec siedem i pół. Teraz potrzebna była nauczycielka z państwowym egzaminem, ale „skromna”. Trzeba było przysłać życiorys, świadectwa i fotografię. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_179_264664)
+
 ### Ogień w młynie
 
 W sierpniu 1896 roku w Przyrzeczu wybuchł nocny pożar. Matz stracił dom z tartakiem, dom robotników, stajnię i duży zapas drewna. Drewno nie było ubezpieczone. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756) Tartak odbudowano, bo jest na mapie z 1935 roku. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) Jeszcze w 1915 roku młynarz dawał ogłoszenia do gazety. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.286.21070511)
@@ -161,14 +169,6 @@ Z ogłoszeń widać, że żył zamożnie. Szukał czeladnika, [26](https://arch
 ![Nocny pożar](assets/pozar1896.webp)
 
 Spłonęły dom z tartakiem, dom robotników i stajnia. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_193_257756)
-
-### Nauczycielka do młyna
-
-Matzowie szukali ludzi do pracy przez gazetę. W 1894 roku młynarz chciał kierownika, który „nie boi się żadnej pracy”. Miał znać się trochę na maszynie parowej, pilnować robotników na placu i sprzedawać deski. Płacił trzy marki dziennie. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_269_247867)
-
-W sierpniu 1895 roku pani Matz szukała wychowawczyni dla dwojga dzieci. Starsze miało osiem lat, młodsze pięć i pół. Kandydatka miała być ewangeliczką i umieć grać. Pensja wynosiła 200 marek, pewnie za rok. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_184_257469)
-
-Dwa lata później dziewczynka miała już dziesięć lat, a chłopiec siedem i pół. Teraz potrzebna była nauczycielka z państwowym egzaminem, ale „skromna”. Trzeba było przysłać życiorys, świadectwa i fotografię. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_179_264664)
 
 ### Wojna na papierze
 
@@ -232,13 +232,13 @@ Breńsk i Dzików zajęto 26 lutego 1945 roku. Taką datę podało kalendarium
 
 Jan Grugiel z Rzeczenicy zapamiętał napad z pierwszych lat po wojnie. [Piekarz Edmund Budzyński](https://adamzorib.github.io/rzeczenica/#piekarz) wiózł Niemców furmanką na stację w Czarnem. W lesie koło Breńska napadła ich banda i zastrzeliła konia. Sprawców złapano. [48](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=142)
 
-### Nowi sąsiedzi
-
-We wrześniu 1947 roku w Dzikowie mieszkało czterdzieści rodzin polskich i dwadzieścia jeden ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [50](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Breńska w tym spisie osobno nie ma.
-
 ### Jeden koń na całą wieś
 
 Jak było w samym Breńsku, też zapamiętał Jan Grugiel. Niemcy wyjeżdżali ze zrujnowanej wsi w latach 1945 i 1946. Osadników było mało i nie mieli zwierząt. Na cały Breńsk przydzielono jednego konia. Dostał go sołtys Józef Grada. We wsi było dziesięć gospodarstw i szkoła. [48](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=142)
+
+### Nowi sąsiedzi
+
+We wrześniu 1947 roku w Dzikowie mieszkało czterdzieści rodzin polskich i dwadzieścia jeden ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [50](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Breńska w tym spisie osobno nie ma.
 
 ### Brzęczek
 
