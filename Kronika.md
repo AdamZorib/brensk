@@ -164,6 +164,14 @@ W październiku 1897 roku nauczyciel Reschke i jego żona ogłosili w gazeci
 
 W marcu 1898 roku wieś dostała małą placówkę pocztową. [35](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=141) 10 września 1912 roku przeszły tędy manewry. Padało cały dzień. Niemiecki następca tronu długo stał samochodem na rynku w Czarnem, bo w wąskiej ulicy nie mógł minąć artylerii. Żołnierzy było około pięciu tysięcy. Jedni nocowali potem w domach w Breńsku i sąsiednich wsiach, inni pod gołym niebem koło Breńska. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714) Czy książę też tędy przejechał, gazeta nie pisze.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 31 wpisów z miejscem Brenzig w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Prenzig. To 30 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 4 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Ernst Bartz, Friedrich Teske. Z 1917 roku: Johann Perlick, Franz Klawohn. [77](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Więcej jest nazwisk ze słowem „zaginiony”, bo jedenaście. Co się z nimi stało, listy nie mówią. [77](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Dziewiętnaścioro uczniów
 
 ### Szkoła tu i szkoła tam
@@ -301,6 +309,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1900** — Kamienne młoty z Dzikowa trafiają do muzeum. [69](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635479/page/n2)
 
 **10 IX 1912** — Żołnierze z manewrów nocują we wsi. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714)
+
+**1914–1919** — Listy strat z wojny. Przy 4 nazwiskach słowo „nie żyje”. [77](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — Dziewiętnaścioro dzieci w szkole. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
@@ -510,7 +520,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 17: „Brensk oder Schüttkathen”, 6 dymów. S. 41 (skan 189): „Dickhöfen oder Theerofen”, 8 dymów. Skan 414: „Ziemer Mühle oder Zimmer Mühle”, 2 dymy. — Odczyt ze skanu · XII 2026
 
 9. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000 z pomiarów 1796–1802: Brenzig, „Ziemermuhle M. u. S. M.”, Dikhofen, „T. O.”. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000 z pomiarów 1796–1802: Brenzig, „Ziemermuhle M. u. S. M.”, Dikhofen, „T. O.”. — Odczyt ze skanu · XII 2026
 
 10. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 1, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=186) · DE  
    Nr 4642 Brenzig, 54 osoby. Skan 285: Dikhof 17, Klein-Dikhof 10. — Odczyt ze skanu · XII 2026
@@ -712,6 +722,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [Dziennik Bałtycki, dodatek człuchowski, 6 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251) · PL  
    Wybory uzupełniające do Rady Gminy Rzeczenica: pierwszy raz lokal wyborczy w świetlicy w Breńsku, 231 uprawnionych. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 31 wpisów z miejscem Brenzig, Kreis Schlochau, 30 różnych nazwisk z imieniem, 4 ze słowem „tot”. Także z przekręconą nazwą, na przykład Prenzig. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
