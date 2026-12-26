@@ -158,7 +158,7 @@ W 1895 roku czasopismo dla wojskowych wydrukowało zadanie dla oficerów. Oddz
 
 ### Mały Erich
 
-W październiku 1897 roku nauczyciel Reschke i jego żona ogłosili w gazecie: „Dzisiaj o trzeciej rano nasz mały Erich dostał, z Bożą pomocą, zdrową i silną siostrzyczkę”. Był to 6 października. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762) Osiem miesięcy później posada w Breńsku znów była wolna. [36](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=212)
+W październiku 1897 roku nauczyciel Reschke i jego żona ogłosili w gazecie: „Dzisiaj o trzeciej rano nasz mały Erich dostał, z Bożą pomocą, zdrową i silną siostrzyczkę”. Był to 6 października. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762) Erich miał wtedy najpewniej półtora roku. On też urodził się w środku nocy. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_082_257610) Osiem miesięcy później posada w Breńsku znów była wolna. [36](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=212)
 
 ### Poczta i następca tronu
 
