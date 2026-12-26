@@ -74,6 +74,12 @@ W ostatniej kolumnie są miejsca zbiórek, wśród nich Zimmermühle i Brenzig
 
 Pod koniec 1861 roku pruska statystyka policzyła [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). [Zbór w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci) miał 168 osób, ale tylko 27 z nich mieszkało w mieście. Reszta żyła gdzie indziej, niektórzy daleko, w [Debrznie](https://adamzorib.github.io/debrzno/) albo w Koszalinie. Trzy osoby były z Breńska. [79](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
 
+### Sto pięćdziesiąt talarów
+
+Gospodarz Johann Haß z Breńska pożyczył komuś 150 talarów na sześć procent. Odsetki liczono od 25 lipca 1862 roku. Dług zapisano w księdze gruntowej na gospodarstwie numer 4 we wsi Hammer. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4377WJMGKDHZU2FSYAXEGL24CKXSMAD?issuepage=7) To najpewniej Hamer koło [Koczały](https://adamzorib.github.io/koczala/).
+
+W 1890 roku temu gospodarstwu należało się 521 marek i 40 fenigów odszkodowania. Urząd ogłosił wtedy, że w księdze nadal stoi dług wobec Haßa. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IGEBS7BBYUPGPUBYW2U3ZRFXNKRWHO5V?issuepage=14) Stał tam jeszcze w 1928 roku, po sześćdziesięciu sześciu latach. Właściciel gospodarstwa, Karl Taube, chciał się go pozbyć. Sąd wezwał więc tego, kto ma dokument pożyczki, żeby zgłosił się do 9 października. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4377WJMGKDHZU2FSYAXEGL24CKXSMAD?issuepage=7) Czy dług kiedyś spłacono, nie wiemy.
+
 ### Wielki ogień
 
 W 1864 roku gdańska gazeta opisała sprawę z sądu. Żona zagrodnika Albrechta z Breńska miała wysypkę. Zapytała o radę Laasera Lazarusa, handlarza z Czarnego. Usłyszała, że chorobę zadali jej źli ludzie. Ciało odpadnie jej od kości, a potem zachoruje mąż i bydło. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
@@ -114,7 +120,7 @@ Zawiadomienie w dzienniku urzędowym. [17](https://www.digitale-sammlungen.de/d
 
 ### Koniec starych praw do lasu
 
-Gospodarze z Breńska od dawna mogli korzystać z lasu dóbr [Czarne](https://adamzorib.github.io/czarne/). Paśli tam zwierzęta, brali drewno na opał i na budowę, grabili ściółkę. W czerwcu 1884 roku urząd ogłosił, że te prawa zostaną wykupione. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E2ZLGIKFEDXCSJDWBQPQPF2SXQCNZQJV?issuepage=7) Za utracone pastwisko należały się pieniądze. Pod koniec 1890 roku wdowie Karoline Belz i jej dzieciom przyznano 1250 marek. [85](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Karl Bartz miał dostać 1090 marek, najpewniej też za pastwisko. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15)
+Gospodarze z Breńska od dawna mogli korzystać z lasu dóbr [Czarne](https://adamzorib.github.io/czarne/). Paśli tam zwierzęta, brali drewno na opał i na budowę, grabili ściółkę. W czerwcu 1884 roku urząd ogłosił, że te prawa zostaną wykupione. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E2ZLGIKFEDXCSJDWBQPQPF2SXQCNZQJV?issuepage=7) We wrześniu ogłosił to samo o łące, na której zwierzęta pasło kilku gospodarzy z Breńska. Łąkę nazywano „Zahn-Wiese”. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZKMZ4WMIIH444DOZHFUU2MRXSJW3CM3?issuepage=6) Nazwa pochodzi najpewniej od Czernicy, po niemiecku Zahne. [3](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Za utracone pastwisko należały się pieniądze. Pod koniec 1890 roku wdowie Karoline Belz i jej dzieciom przyznano 1250 marek. [85](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Karl Bartz miał dostać 1090 marek, najpewniej też za pastwisko. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15)
 
 ### Pięćdziesiąt lat z dziećmi
 
@@ -193,6 +199,12 @@ W marcu 1898 roku wieś dostała małą placówkę pocztową. [35](https://www
 ### Kładka bez poręczy
 
 W grudniu 1912 roku do młyna w Przyrzeczu szedł po zmroku gospodarz Ladwig z [Międzyborza](https://adamzorib.github.io/miedzyborz/). Wracał z pracy w kopalni żwiru koło [Bińcza](https://adamzorib.github.io/bincze/) i chciał jeszcze coś załatwić u Matza. Przechodził po kładce nad tamą. Nie było przy niej poręczy. W ciemności spadł do młyńskiego stawu i utonął. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5) Gazeta nazwała jego wieś „Wehnersdorf”, ale to najpewniej Międzybórz.
+
+### Pół wieku bez wiadomości
+
+Henriette Becker mieszkała w Breńsku do 1867 roku. Jej mąż Jacob był rzemieślnikiem i robił noże. Ona z domu też nazywała się Becker. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XINGR7HSYFLGEA6VN5TQINGU4Q24RTO?issuepage=23) Potem ślad się urywa.
+
+W czerwcu 1913 roku sąd w Czarnem wezwał ją przez gazetę, żeby się zgłosiła. Poprosił o to gospodarz Wilhelm Klawohn z Breńska. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YNY5X3KU62GMWOJNEPSICHMDCUGPKV7M?issuepage=7) Po co mu to było, ogłoszenie nie mówi. 16 stycznia 1914 roku sąd uznał ją za zmarłą. Za dzień śmierci przyjął 31 grudnia 1872 roku. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XINGR7HSYFLGEA6VN5TQINGU4Q24RTO?issuepage=23) To data umowna. Kiedy naprawdę umarła i gdzie, nie wiemy.
 
 ### Listy strat
 
@@ -332,6 +344,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **koniec 1861** — Trzy osoby ze wsi należą do zboru baptystów w Czarnem. [79](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
 
+**25 VII 1862** — Od tego dnia liczono odsetki od pożyczki Johanna Haßa. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4377WJMGKDHZU2FSYAXEGL24CKXSMAD?issuepage=7)
+
 **31 VIII 1864** — Gazeta opisuje znachora z Czarnego. [15](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/1up)
 
 **1867** — 188 mieszkańców. Kilka lat wcześniej było ich 211, najwięcej w spisach. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [16](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
@@ -341,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 IX 1874** — Breńsk w gminie Dzików. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=413)
 
 **VI 1884** — Urząd ogłasza wykup praw do lasu. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E2ZLGIKFEDXCSJDWBQPQPF2SXQCNZQJV?issuepage=7)
+
+**IX 1884** — Urząd ogłasza wykup praw wypasu na „Zahn-Wiese”. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZKMZ4WMIIH444DOZHFUU2MRXSJW3CM3?issuepage=6)
 
 **28 II 1886** — Nauczyciel Haß świętuje pięćdziesiąt lat pracy. [20](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_054_138995)
 
@@ -371,6 +387,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 IX 1912** — Żołnierze z manewrów nocują we wsi. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_216_166714)
 
 **XII 1912** — Ladwig z Międzyborza tonie w młyńskim stawie w Przyrzeczu. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5)
+
+**16 I 1914** — Sąd uznaje zaginioną Henriette Becker za zmarłą. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XINGR7HSYFLGEA6VN5TQINGU4Q24RTO?issuepage=23)
 
 **1914–1919** — Listy strat z wojny. Przy 4 nazwiskach słowo „nie żyje”. [78](https://doi.org/10.5281/zenodo.18330751)
 
@@ -446,6 +464,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Martin Jeschke i Johann Henning** — poborowi, których sąd szukał w 1869 roku
 
 **Haß** — nauczyciel w Dzikowie, uczył pięćdziesiąt lat
+
+**Henriette Becker** — mieszkała w Breńsku do 1867 roku, potem zaginęła
 
 **August Matz** — młynarz w Przyrzeczu, właściciel tartaku
 
@@ -853,6 +873,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 XII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XLNWCFYFMITUOWUB4WK5ZVJGGQOMVTDU?issuepage=11) · DE  
    S. 11: wyrok sądu w Czarnem w sprawie Theodora Perlicka. — Odczyt ze skanu · XII 2026
+
+96. [Deutscher Reichsanzeiger, 11 VI 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IGEBS7BBYUPGPUBYW2U3ZRFXNKRWHO5V?issuepage=14) · DE  
+   S. 14: 521 marek i 40 fenigów dla gospodarstwa Hammer nr 4, obciążonego długiem. — Odczyt ze skanu · XII 2026
+
+97. [Deutscher Reichsanzeiger, 11 VI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4377WJMGKDHZU2FSYAXEGL24CKXSMAD?issuepage=7) · DE  
+   S. 7: Karl Taube chce usunąć z księgi stary dług. — Odczyt ze skanu · XII 2026
+
+98. [Deutscher Reichsanzeiger, 6 IX 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZKMZ4WMIIH444DOZHFUU2MRXSJW3CM3?issuepage=6) · DE  
+   S. 6: wykup praw wypasu na „Zahn-Wiese”. — Odczyt ze skanu · XII 2026
+
+99. [Deutscher Reichsanzeiger, 6 VI 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YNY5X3KU62GMWOJNEPSICHMDCUGPKV7M?issuepage=7) · DE  
+   S. 7: sąd w Czarnem wzywa zaginioną Henriette Becker. — Odczyt ze skanu · XII 2026
+
+100. [Deutscher Reichsanzeiger, 21 I 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4XINGR7HSYFLGEA6VN5TQINGU4Q24RTO?issuepage=23) · DE  
+   S. 23: wyrok z 16 stycznia i umowna data śmierci. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
