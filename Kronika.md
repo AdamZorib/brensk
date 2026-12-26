@@ -292,7 +292,7 @@ We wrześniu 2007 roku Breńsk miał najładniejszy wieniec na gminnych dożynk
 
 ### Półtora tysiąca złotych
 
-W 2010 roku całe sołectwo miało 343 mieszkańców w pięciu miejscowościach. W samym Breńsku mieszkało 79 osób. Rada sołecka dostawała półtora tysiąca złotych na rok. Starczało na zabawę karnawałową i Dzień Dziecka dla dzieci oraz na 8 marca dla kobiet. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+W 2010 roku całe sołectwo miało 343 mieszkańców w pięciu miejscowościach. W samym Breńsku mieszkało 79 osób. Rada sołecka dostawała półtora tysiąca złotych na rok. Starczało na zabawę karnawałową i Dzień Dziecka dla dzieci oraz na 8 marca dla kobiet. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) W 2009 roku w Zalesiu zrobiono boisko. Na ugór wysypano ponad sto wywrotek ziemi. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 Świetlicę wyremontowano w Breńsku, choć sołtys mówiła, że właśnie tu jest najmniej dzieci. Chodnika nie było w żadnej z pięciu miejscowości. Gazeta zapytała ją o marzenia. „Wydaje mi się, że to, co powiem, jest nierealne”, zaczęła. Chciała świetlicy w każdej wsi, a jeśli nie, to chociaż w [Gockowie](https://adamzorib.github.io/gockowo/). [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
