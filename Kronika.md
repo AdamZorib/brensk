@@ -254,7 +254,7 @@ W 1929 roku o to samo poprosił gospodarz Robert Haß. Chodziło o Oskara Ha
 
 ### Czterej kupcy i młyn
 
-Młynarz August Matz był w sądowym rejestrze firm od listopada 1905 roku. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19) 16 grudnia 1922 roku zawarto umowę spółki „Ziemermühle”. Tak nazywało się po niemiecku Przyrzecze. Spółka miała kupić majątek młyński z młynem i tartakiem i nim zarządzać. Kierowali nią czterej kupcy. John Neumann oraz Siegfried i Paul Blumenthalowie byli z [Czarnego](https://adamzorib.github.io/czarne/miasto/#johannamuhle). Hellmuth Blumenthal mieszkał pod Berlinem. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVM5CIVAL7RQZ4C6FXAOTPSBY3WQBPYJ?issuepage=27) Czy kupili młyn, nie wiemy. W sierpniu 1924 roku sąd zapisał, że wszyscy czterej kupcy odeszli z zarządu. Spółką kierował odtąd Paul Heuschele, właściciel majątku z Przyrzecza. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZQY42ERCXGZXITCMBGMQJ5WOJSTT4W3Q?issuepage=12) W lutym 1925 roku wspólnicy uchwalili, że spółkę rozwiązują. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AM3EAWQTHRQI66LEUZU47RJGKXP6OXYZ?issuepage=25) Spółkę wykreślono w maju 1926 roku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EJNSZJDX3L2PYETFYEOTDLCHGBPOJJ3D?issuepage=24) Firma Matza została w rejestrze do lipca 1935 roku. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7B6O2CEWA5TCHWEADVHMA5OJPGPDZIH?issuepage=16)
+Młynarz August Matz był w sądowym rejestrze firm od listopada 1905 roku. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19) 16 grudnia 1922 roku zawarto umowę spółki „Ziemermühle”. Tak nazywało się po niemiecku Przyrzecze. Spółka miała kupić majątek młyński z młynem i tartakiem i nim zarządzać. Kierowali nią czterej kupcy. John Neumann oraz Siegfried i Paul Blumenthalowie byli z [Czarnego](https://adamzorib.github.io/czarne/miasto/#johannamuhle). Hellmuth Blumenthal mieszkał w Berlinie, w dzielnicy Lichterfelde. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WVM5CIVAL7RQZ4C6FXAOTPSBY3WQBPYJ?issuepage=27) Czy kupili młyn, nie wiemy. W sierpniu 1924 roku sąd zapisał, że wszyscy czterej kupcy odeszli z zarządu. Spółką kierował odtąd Paul Heuschele, właściciel majątku z Przyrzecza. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZQY42ERCXGZXITCMBGMQJ5WOJSTT4W3Q?issuepage=12) W lutym 1925 roku wspólnicy uchwalili, że spółkę rozwiązują. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AM3EAWQTHRQI66LEUZU47RJGKXP6OXYZ?issuepage=25) Spółkę wykreślono w maju 1926 roku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EJNSZJDX3L2PYETFYEOTDLCHGBPOJJ3D?issuepage=24) Firma Matza została w rejestrze do lipca 1935 roku. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7B6O2CEWA5TCHWEADVHMA5OJPGPDZIH?issuepage=16)
 
 ### Szkoła tu i szkoła tam
 
@@ -322,6 +322,8 @@ Ilu ludzi tu mieszka? Policzyła to rodzina sołtysa, bo córka potrzebowała te
 
 Fot. Majonez truskawkowy, Wikimedia Commons, CC BY-SA 4.0, kadr przycięty. [66](https://commons.wikimedia.org/wiki/Category:Bre%C5%84sk)
 
+W 2001 roku gazeta napisała, że oprócz zakładu drzewnego nie ma w Breńsku prawie nic. Pracowali w nim głównie ludzie z gminy Czarne, a z miejscowych „bodajże jedna osoba”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) Potem produkcję przerwano. Kiedy, nie wiemy. Jesienią 2006 roku gmina pisała, że udało się ją wznowić. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
+
 ### Koło na rzece
 
 W Przyrzeczu reporter zobaczył na rzece wielkie drewniane koło. Obok stał zniszczony budynek, „jakiś dworek”. Kupił go człowiek z Konina, który szukał ciszy i chciał hodować ryby. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) To najpewniej dawna posiadłość młynarza Matza. Dzisiejszego stanu nie sprawdzaliśmy.
@@ -353,6 +355,12 @@ We wrześniu 2007 roku Breńsk miał najładniejszy wieniec na gminnych dożynk
 W 2010 roku całe sołectwo miało 343 mieszkańców w pięciu miejscowościach. W samym Breńsku mieszkało 79 osób. Rada sołecka dostawała półtora tysiąca złotych na rok. Starczało na zabawę karnawałową i Dzień Dziecka dla dzieci oraz na 8 marca dla kobiet. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) W 2009 roku w Zalesiu zrobiono boisko. Na ugór wysypano ponad sto wywrotek ziemi. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 Świetlicę wyremontowano w Breńsku, choć sołtys mówiła, że właśnie tu jest najmniej dzieci. Chodnika nie było w żadnej z pięciu miejscowości. Gazeta zapytała sołtys o marzenia. „Wydaje mi się, że to, co powiem, jest nierealne”, zaczęła. Chciała świetlicy w każdej wsi, a jeśli nie, to chociaż w [Gockowie](https://adamzorib.github.io/gockowo/). [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+
+### „Tyle, ile będzie trzeba”
+
+W 2018 roku gmina chciała wyremontować świetlicę w Breńsku. Radio podało, że jest nieczynna od kilkunastu lat. [113](https://weekendfm.pl/?n=73974) Osiem lat wcześniej ówczesna sołtys mówiła jednak, że ją wyremontowano. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) Wójt pokazał nowy projekt na zebraniu wiejskim, właśnie w tej świetlicy. Mieszkańcy Breńska, Gockowa i [Zalesia](https://adamzorib.github.io/grodzisko/) prawie jednomyślnie powiedzieli „nie”. Bali się, że w pierwszym roku będzie 50 tysięcy złotych, a potem pieniędzy zabraknie. [113](https://weekendfm.pl/?n=73974)
+
+Woleli sprzedać stary budynek i postawić nowy w Gockowie, które leży pośrodku. We wrześniu 2018 roku gmina miała zacząć szukać tam działki i pieniędzy. „Poczekamy na nową świetlicę tyle, ile będzie trzeba”, mówiła sołtys. [113](https://weekendfm.pl/?n=73974) Czy ją zbudowano, nie wiemy.
 
 ### Dziś
 
@@ -461,6 +469,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2007** — Pierwszy lokal wyborczy w Breńsku. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
 
 **IX 2008** — Zwycięstwo w Turnieju Sołectw. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82577)
+
+**IX 2018** — Wieś woli poczekać na nową świetlicę w Gockowie. [113](https://weekendfm.pl/?n=73974)
 
 ## Liczby, nazwy, osoby
 
@@ -968,6 +978,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [Głos Słupski, nr 288, 16 X 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) · PL  
    Komisja Badania Zbrodni Hitlerowskich szuka świadków publicznych egzekucji Polaków, między innymi w miejscowościach Brzęczek i Leśny Młyn. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Radio Weekend FM, 20 IX 2018](https://weekendfm.pl/?n=73974) · PL  
+   Mieszkańcy Breńska, Gockowa i Zalesia nie chcą remontu starej świetlicy. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
